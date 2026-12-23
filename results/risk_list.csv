@@ -1,0 +1,886 @@
+Rank,Student ID,Risk band,Risk score,Reason 1,Reason 2,Reason 3
+1,S0690,High,0.999,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Mature student: may need flexible study support
+2,S3534,High,0.999,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Mature student: may need flexible study support
+3,S1549,High,0.999,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Previous qualification route: offer study skills support
+4,S2022,High,0.999,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Course with higher dropout: offer programme mentoring
+5,S0036,High,0.999,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Outstanding payments: offer a financial support check-in
+6,S0712,High,0.999,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Mature student: may need flexible study support
+7,S1382,High,0.999,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Regional economy at entry (context only)
+8,S2005,High,0.999,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Course with higher dropout: offer programme mentoring
+9,S0679,High,0.999,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Mature student: may need flexible study support
+10,S1223,High,0.998,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Outstanding payments: offer a financial support check-in
+11,S0645,High,0.998,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Outstanding payments: offer a financial support check-in
+12,S3820,High,0.998,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Course with higher dropout: offer programme mentoring
+13,S1851,High,0.998,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Admission route linked with higher risk: offer a welcome check-in
+14,S1387,High,0.998,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Course with higher dropout: offer programme mentoring
+15,S1283,High,0.998,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Course with higher dropout: offer programme mentoring
+16,S2449,High,0.998,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Outstanding payments: offer a financial support check-in
+17,S2448,High,0.997,Few semester 1 units passed: offer academic support,Credit transfer pattern: check study plan,Heavy semester 1 course load: check study plan
+18,S3224,High,0.997,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Outstanding payments: offer a financial support check-in
+19,S2408,High,0.997,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Mature student: may need flexible study support
+20,S3263,High,0.997,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Outstanding payments: offer a financial support check-in
+21,S0256,High,0.997,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Outstanding payments: offer a financial support check-in
+22,S0496,High,0.997,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Course with higher dropout: offer programme mentoring
+23,S3905,High,0.997,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Admission route linked with higher risk: offer a welcome check-in
+24,S0843,High,0.997,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Course with higher dropout: offer programme mentoring
+25,S1748,High,0.997,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Regional economy at entry (context only)
+26,S1573,High,0.996,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Mature student: may need flexible study support
+27,S1540,High,0.996,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Mature student: may need flexible study support
+28,S1767,High,0.996,Fees not up to date: offer a financial support check-in,Few semester 1 units passed: offer academic support,Heavy semester 1 course load: check study plan
+29,S2271,High,0.996,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Mature student: may need flexible study support
+30,S2749,High,0.996,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Mature student: may need flexible study support
+31,S1417,High,0.996,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Few semester 1 exams taken: check engagement
+32,S0514,High,0.996,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Mature student: may need flexible study support
+33,S3527,High,0.996,Fees not up to date: offer a financial support check-in,Heavy semester 1 course load: check study plan,Credit transfer pattern: check study plan
+34,S2441,High,0.996,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Admission route linked with higher risk: offer a welcome check-in
+35,S1626,High,0.995,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Mature student: may need flexible study support
+36,S2486,High,0.995,Fees not up to date: offer a financial support check-in,Heavy semester 1 course load: check study plan,Credit transfer pattern: check study plan
+37,S0973,High,0.995,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Mature student: may need flexible study support
+38,S1688,High,0.995,Fees not up to date: offer a financial support check-in,Few semester 1 units passed: offer academic support,Outstanding payments: offer a financial support check-in
+39,S3206,High,0.994,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Course with higher dropout: offer programme mentoring
+40,S0735,High,0.994,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Mature student: may need flexible study support
+41,S0811,High,0.994,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Outstanding payments: offer a financial support check-in
+42,S4284,High,0.993,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Outstanding payments: offer a financial support check-in
+43,S2086,High,0.993,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Course with higher dropout: offer programme mentoring
+44,S2751,High,0.993,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Admission route linked with higher risk: offer a welcome check-in
+45,S1542,High,0.993,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Mature student: may need flexible study support
+46,S1274,High,0.992,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Mature student: may need flexible study support
+47,S3066,High,0.992,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Outstanding payments: offer a financial support check-in
+48,S1511,High,0.991,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Course with higher dropout: offer programme mentoring
+49,S3199,High,0.991,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Mature student: may need flexible study support
+50,S3341,High,0.99,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Course with higher dropout: offer programme mentoring
+51,S3488,Medium,0.99,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Course with higher dropout: offer programme mentoring
+52,S0841,Medium,0.99,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Outstanding payments: offer a financial support check-in
+53,S2524,Medium,0.99,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Regional economy at entry (context only)
+54,S0240,Medium,0.989,Fees not up to date: offer a financial support check-in,Few semester 1 units passed: offer academic support,Outstanding payments: offer a financial support check-in
+55,S4416,Medium,0.988,Fees not up to date: offer a financial support check-in,Few semester 1 units passed: offer academic support,Mature student: may need flexible study support
+56,S1570,Medium,0.988,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Mature student: may need flexible study support
+57,S2487,Medium,0.987,Few semester 1 units passed: offer academic support,Mature student: may need flexible study support,Admission route linked with higher risk: offer a welcome check-in
+58,S1800,Medium,0.986,Fees not up to date: offer a financial support check-in,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring
+59,S2690,Medium,0.985,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Course with higher dropout: offer programme mentoring
+60,S1205,Medium,0.985,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Admission route linked with higher risk: offer a welcome check-in
+61,S0717,Medium,0.985,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Previous qualification route: offer study skills support
+62,S1639,Medium,0.984,Few semester 1 units passed: offer academic support,Outstanding payments: offer a financial support check-in,Previous qualification route: offer study skills support
+63,S2757,Medium,0.984,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Admission route linked with higher risk: offer a welcome check-in
+64,S4277,Medium,0.984,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Admission route linked with higher risk: offer a welcome check-in
+65,S2911,Medium,0.983,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Few semester 1 exams taken: check engagement
+66,S3497,Medium,0.983,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Mature student: may need flexible study support
+67,S3075,Medium,0.983,Credit transfer pattern: check study plan,Heavy semester 1 course load: check study plan,Fees not up to date: offer a financial support check-in
+68,S3714,Medium,0.982,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Mature student: may need flexible study support
+69,S2328,Medium,0.982,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Mature student: may need flexible study support
+70,S4141,Medium,0.981,Few semester 1 units passed: offer academic support,Mature student: may need flexible study support,Outstanding payments: offer a financial support check-in
+71,S4358,Medium,0.981,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Outstanding payments: offer a financial support check-in
+72,S3745,Medium,0.981,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in
+73,S3103,Medium,0.981,Fees not up to date: offer a financial support check-in,Few semester 1 units passed: offer academic support,Regional economy at entry (context only)
+74,S1787,Medium,0.981,Few semester 1 units passed: offer academic support,Mature student: may need flexible study support,Regional economy at entry (context only)
+75,S0532,Medium,0.981,Few semester 1 units passed: offer academic support,Few semester 1 exams taken: check engagement,Course with higher dropout: offer programme mentoring
+76,S2034,Medium,0.979,Few semester 1 units passed: offer academic support,Mature student: may need flexible study support,Course with higher dropout: offer programme mentoring
+77,S0749,Medium,0.977,Few semester 1 units passed: offer academic support,Previous qualification route: offer study skills support,Admission route linked with higher risk: offer a welcome check-in
+78,S0278,Medium,0.976,Fees not up to date: offer a financial support check-in,Credit transfer pattern: check study plan,Course with higher dropout: offer programme mentoring
+79,S1630,Medium,0.976,Few semester 1 units passed: offer academic support,Outstanding payments: offer a financial support check-in,Regional economy at entry (context only)
+80,S0907,Medium,0.975,Few semester 1 units passed: offer academic support,Regional economy at entry (context only),Course with higher dropout: offer programme mentoring
+81,S1363,Medium,0.975,Few semester 1 units passed: offer academic support,Admission route linked with higher risk: offer a welcome check-in,Few semester 1 exams taken: check engagement
+82,S4090,Medium,0.975,Fees not up to date: offer a financial support check-in,Few semester 1 units passed: offer academic support,Credit transfer pattern: check study plan
+83,S2931,Medium,0.974,Few semester 1 units passed: offer academic support,Mature student: may need flexible study support,Previous qualification route: offer study skills support
+84,S3056,Medium,0.974,Fees not up to date: offer a financial support check-in,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring
+85,S3015,Medium,0.972,Few semester 1 units passed: offer academic support,Course was a lower choice: check course fit,Heavy semester 1 course load: check study plan
+86,S1014,Medium,0.971,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Few semester 1 exams taken: check engagement
+87,S4009,Medium,0.971,Fees not up to date: offer a financial support check-in,Course with higher dropout: offer programme mentoring,Few semester 1 units passed: offer academic support
+88,S2712,Medium,0.971,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Mature student: may need flexible study support
+89,S1510,Medium,0.97,Few semester 1 units passed: offer academic support,Mature student: may need flexible study support,Heavy semester 1 course load: check study plan
+90,S4262,Medium,0.969,Credit transfer pattern: check study plan,Fees not up to date: offer a financial support check-in,Heavy semester 1 course load: check study plan
+91,S1537,Medium,0.969,Few semester 1 units passed: offer academic support,Admission route linked with higher risk: offer a welcome check-in,Heavy semester 1 course load: check study plan
+92,S4289,Medium,0.968,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Outstanding payments: offer a financial support check-in
+93,S0497,Medium,0.968,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in
+94,S0968,Medium,0.968,Few semester 1 units passed: offer academic support,Mature student: may need flexible study support,Admission route linked with higher risk: offer a welcome check-in
+95,S0478,Medium,0.968,Few semester 1 units passed: offer academic support,Admission route linked with higher risk: offer a welcome check-in,Heavy semester 1 course load: check study plan
+96,S1951,Medium,0.967,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Few semester 1 exams taken: check engagement
+97,S1861,Medium,0.967,Few semester 1 units passed: offer academic support,Outstanding payments: offer a financial support check-in,Admission route linked with higher risk: offer a welcome check-in
+98,S1263,Medium,0.967,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Few semester 1 exams taken: check engagement
+99,S4076,Medium,0.966,Few semester 1 units passed: offer academic support,Regional economy at entry (context only),Few semester 1 exams taken: check engagement
+100,S0924,Medium,0.965,Fees not up to date: offer a financial support check-in,Few semester 1 units passed: offer academic support,Mature student: may need flexible study support
+101,S3384,Medium,0.962,Few semester 1 units passed: offer academic support,Mature student: may need flexible study support,Admission route linked with higher risk: offer a welcome check-in
+102,S0091,Medium,0.959,Few semester 1 units passed: offer academic support,Admission route linked with higher risk: offer a welcome check-in,Heavy semester 1 course load: check study plan
+103,S3186,Medium,0.958,Few semester 1 units passed: offer academic support,Regional economy at entry (context only),Few semester 1 exams taken: check engagement
+104,S1474,Medium,0.958,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in
+105,S3935,Medium,0.954,Few semester 1 units passed: offer academic support,Admission route linked with higher risk: offer a welcome check-in,Course with higher dropout: offer programme mentoring
+106,S2228,Medium,0.952,Few semester 1 units passed: offer academic support,Outstanding payments: offer a financial support check-in,Regional economy at entry (context only)
+107,S3583,Medium,0.952,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in
+108,S1136,Medium,0.947,Fees not up to date: offer a financial support check-in,Credit transfer pattern: check study plan,Heavy semester 1 course load: check study plan
+109,S3253,Medium,0.947,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Previous qualification route: offer study skills support
+110,S2267,Medium,0.947,Few semester 1 units passed: offer academic support,Mature student: may need flexible study support,Credit transfer pattern: check study plan
+111,S0917,Medium,0.94,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in
+112,S4373,Medium,0.938,Few semester 1 units passed: offer academic support,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+113,S0809,Medium,0.938,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid
+114,S0193,Medium,0.938,Few semester 1 units passed: offer academic support,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+115,S4216,Medium,0.937,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Outstanding payments: offer a financial support check-in
+116,S1389,Medium,0.936,Few semester 1 units passed: offer academic support,Course was a lower choice: check course fit,Admission route linked with higher risk: offer a welcome check-in
+117,S0394,Medium,0.936,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Admission route linked with higher risk: offer a welcome check-in
+118,S0660,Medium,0.936,Few semester 1 units passed: offer academic support,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+119,S2268,Medium,0.936,Few semester 1 units passed: offer academic support,No scholarship: check eligibility for financial aid,Course was a lower choice: check course fit
+120,S2935,Medium,0.926,Few semester 1 units passed: offer academic support,Mature student: may need flexible study support,Admission route linked with higher risk: offer a welcome check-in
+121,S4327,Medium,0.926,Fees not up to date: offer a financial support check-in,Outstanding payments: offer a financial support check-in,Few semester 1 units passed: offer academic support
+122,S1879,Medium,0.926,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Outstanding payments: offer a financial support check-in
+123,S0248,Medium,0.926,Fees not up to date: offer a financial support check-in,Few semester 1 units passed: offer academic support,Outstanding payments: offer a financial support check-in
+124,S2327,Medium,0.925,Few semester 1 units passed: offer academic support,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+125,S3584,Medium,0.925,Fees not up to date: offer a financial support check-in,Outstanding payments: offer a financial support check-in,Few semester 1 units passed: offer academic support
+126,S3732,Medium,0.921,Heavy semester 1 course load: check study plan,Credit transfer pattern: check study plan,Admission route linked with higher risk: offer a welcome check-in
+127,S3275,Medium,0.921,Few semester 1 units passed: offer academic support,Mature student: may need flexible study support,Admission route linked with higher risk: offer a welcome check-in
+128,S2451,Medium,0.92,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Outstanding payments: offer a financial support check-in
+129,S3366,Medium,0.918,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,No scholarship: check eligibility for financial aid
+130,S1713,Medium,0.914,Fees not up to date: offer a financial support check-in,Mature student: may need flexible study support,Heavy semester 1 course load: check study plan
+131,S3638,Medium,0.91,Fees not up to date: offer a financial support check-in,Course with higher dropout: offer programme mentoring,Outstanding payments: offer a financial support check-in
+132,S3342,Medium,0.91,Fees not up to date: offer a financial support check-in,Outstanding payments: offer a financial support check-in,Course with higher dropout: offer programme mentoring
+133,S4312,Medium,0.91,Few semester 1 units passed: offer academic support,Course was a lower choice: check course fit,No scholarship: check eligibility for financial aid
+134,S1700,Medium,0.91,Few semester 1 units passed: offer academic support,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in
+135,S4247,Medium,0.909,Credit transfer pattern: check study plan,Heavy semester 1 course load: check study plan,Fees not up to date: offer a financial support check-in
+136,S2331,Medium,0.906,Few semester 1 units passed: offer academic support,Mature student: may need flexible study support,Course was a lower choice: check course fit
+137,S4376,Medium,0.906,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid
+138,S1318,Medium,0.906,Fees not up to date: offer a financial support check-in,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring
+139,S1594,Medium,0.906,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Outstanding payments: offer a financial support check-in
+140,S2550,Medium,0.905,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Outstanding payments: offer a financial support check-in
+141,S2936,Medium,0.905,Few semester 1 units passed: offer academic support,Outstanding payments: offer a financial support check-in,Course with higher dropout: offer programme mentoring
+142,S4302,Medium,0.903,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Regional economy at entry (context only)
+143,S2060,Medium,0.902,Fees not up to date: offer a financial support check-in,Outstanding payments: offer a financial support check-in,Few semester 1 units passed: offer academic support
+144,S1898,Medium,0.901,Fees not up to date: offer a financial support check-in,Outstanding payments: offer a financial support check-in,Course with higher dropout: offer programme mentoring
+145,S3591,Medium,0.899,Few semester 1 units passed: offer academic support,No scholarship: check eligibility for financial aid,Low semester 1 grades: offer tutoring
+146,S1887,Medium,0.897,Fees not up to date: offer a financial support check-in,Credit transfer pattern: check study plan,Heavy semester 1 course load: check study plan
+147,S2649,Medium,0.897,Heavy semester 1 course load: check study plan,Credit transfer pattern: check study plan,Mature student: may need flexible study support
+148,S2095,Medium,0.896,Fees not up to date: offer a financial support check-in,Course with higher dropout: offer programme mentoring,Mature student: may need flexible study support
+149,S4162,Medium,0.894,Fees not up to date: offer a financial support check-in,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in
+150,S4337,Medium,0.892,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid
+151,S4414,Low,0.892,Credit transfer pattern: check study plan,Heavy semester 1 course load: check study plan,Course with higher dropout: offer programme mentoring
+152,S3578,Low,0.889,Few semester 1 units passed: offer academic support,Heavy semester 1 course load: check study plan,Outstanding payments: offer a financial support check-in
+153,S2466,Low,0.889,Course with higher dropout: offer programme mentoring,Mature student: may need flexible study support,Outstanding payments: offer a financial support check-in
+154,S2364,Low,0.887,Few semester 1 units passed: offer academic support,No scholarship: check eligibility for financial aid,Low semester 1 grades: offer tutoring
+155,S2940,Low,0.885,Few semester 1 units passed: offer academic support,Mature student: may need flexible study support,Admission route linked with higher risk: offer a welcome check-in
+156,S1296,Low,0.885,Few semester 1 units passed: offer academic support,Regional economy at entry (context only),Admission route linked with higher risk: offer a welcome check-in
+157,S3862,Low,0.884,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in
+158,S3506,Low,0.883,Few semester 1 units passed: offer academic support,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+159,S0972,Low,0.882,Few semester 1 units passed: offer academic support,Mature student: may need flexible study support,Admission route linked with higher risk: offer a welcome check-in
+160,S3678,Low,0.881,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid
+161,S2326,Low,0.88,Few semester 1 units passed: offer academic support,Mature student: may need flexible study support,Admission route linked with higher risk: offer a welcome check-in
+162,S1718,Low,0.88,Few semester 1 units passed: offer academic support,Heavy semester 1 course load: check study plan,Mature student: may need flexible study support
+163,S4209,Low,0.876,Few semester 1 units passed: offer academic support,Fees not up to date: offer a financial support check-in,Few semester 1 exams taken: check engagement
+164,S1824,Low,0.875,Few semester 1 units passed: offer academic support,Regional economy at entry (context only),Admission route linked with higher risk: offer a welcome check-in
+165,S3965,Low,0.872,Fees not up to date: offer a financial support check-in,Outstanding payments: offer a financial support check-in,Regional economy at entry (context only)
+166,S2245,Low,0.867,Few semester 1 units passed: offer academic support,Mature student: may need flexible study support,Course with higher dropout: offer programme mentoring
+167,S2554,Low,0.867,Few semester 1 units passed: offer academic support,Outstanding payments: offer a financial support check-in,Mature student: may need flexible study support
+168,S1569,Low,0.862,Few semester 1 units passed: offer academic support,Outstanding payments: offer a financial support check-in,Course with higher dropout: offer programme mentoring
+169,S3874,Low,0.861,Fees not up to date: offer a financial support check-in,Few semester 1 units passed: offer academic support,No scholarship: check eligibility for financial aid
+170,S0981,Low,0.86,Credit transfer pattern: check study plan,Few semester 1 units passed: offer academic support,Previous qualification route: offer study skills support
+171,S3723,Low,0.86,Few semester 1 units passed: offer academic support,Regional economy at entry (context only),Admission route linked with higher risk: offer a welcome check-in
+172,S2403,Low,0.857,Fees not up to date: offer a financial support check-in,Few semester 1 units passed: offer academic support,No scholarship: check eligibility for financial aid
+173,S0867,Low,0.856,Few semester 1 units passed: offer academic support,Admission route linked with higher risk: offer a welcome check-in,Mature student: may need flexible study support
+174,S1637,Low,0.854,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Mature student: may need flexible study support
+175,S3189,Low,0.852,Few semester 1 units passed: offer academic support,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+176,S2107,Low,0.851,Few semester 1 units passed: offer academic support,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+177,S0808,Low,0.848,Fees not up to date: offer a financial support check-in,Course with higher dropout: offer programme mentoring,Outstanding payments: offer a financial support check-in
+178,S3700,Low,0.841,Few semester 1 units passed: offer academic support,No scholarship: check eligibility for financial aid,Low semester 1 grades: offer tutoring
+179,S4243,Low,0.838,Fees not up to date: offer a financial support check-in,Few semester 1 units passed: offer academic support,Admission route linked with higher risk: offer a welcome check-in
+180,S2787,Low,0.835,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Previous qualification route: offer study skills support
+181,S3838,Low,0.835,Fees not up to date: offer a financial support check-in,Few semester 1 units passed: offer academic support,Regional economy at entry (context only)
+182,S2652,Low,0.834,Fees not up to date: offer a financial support check-in,Mature student: may need flexible study support,Regional economy at entry (context only)
+183,S0090,Low,0.824,Few semester 1 units passed: offer academic support,Outstanding payments: offer a financial support check-in,Regional economy at entry (context only)
+184,S1842,Low,0.821,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in
+185,S1834,Low,0.82,Fees not up to date: offer a financial support check-in,Few semester 1 units passed: offer academic support,Housing situation linked with higher risk: check living arrangements
+186,S4388,Low,0.819,Fees not up to date: offer a financial support check-in,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring
+187,S2401,Low,0.813,Mature student: may need flexible study support,Heavy semester 1 course load: check study plan,Few semester 1 units passed: offer academic support
+188,S0312,Low,0.811,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in
+189,S3795,Low,0.808,Few semester 1 units passed: offer academic support,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+190,S3997,Low,0.807,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid
+191,S0925,Low,0.801,Few semester 1 units passed: offer academic support,Mature student: may need flexible study support,Course with higher dropout: offer programme mentoring
+192,S3486,Low,0.801,Few semester 1 units passed: offer academic support,Mature student: may need flexible study support,Admission route linked with higher risk: offer a welcome check-in
+193,S2053,Low,0.801,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid
+194,S0731,Low,0.8,Fees not up to date: offer a financial support check-in,Outstanding payments: offer a financial support check-in,Course with higher dropout: offer programme mentoring
+195,S2963,Low,0.797,Few semester 1 units passed: offer academic support,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+196,S4300,Low,0.797,Few semester 1 units passed: offer academic support,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+197,S1582,Low,0.792,Few semester 1 units passed: offer academic support,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+198,S0931,Low,0.783,Few semester 1 units passed: offer academic support,Course was a lower choice: check course fit,No scholarship: check eligibility for financial aid
+199,S3464,Low,0.777,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid
+200,S1772,Low,0.775,Few semester 1 units passed: offer academic support,Regional economy at entry (context only),Admission route linked with higher risk: offer a welcome check-in
+201,S3860,Low,0.773,Few semester 1 units passed: offer academic support,Mature student: may need flexible study support,Course with higher dropout: offer programme mentoring
+202,S0758,Low,0.767,Heavy semester 1 course load: check study plan,Credit transfer pattern: check study plan,Fees not up to date: offer a financial support check-in
+203,S1198,Low,0.764,Course with higher dropout: offer programme mentoring,Few semester 1 units passed: offer academic support,Admission route linked with higher risk: offer a welcome check-in
+204,S2160,Low,0.759,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in
+205,S1176,Low,0.759,Course with higher dropout: offer programme mentoring,Few semester 1 units passed: offer academic support,Regional economy at entry (context only)
+206,S3277,Low,0.757,Credit transfer pattern: check study plan,Heavy semester 1 course load: check study plan,Mature student: may need flexible study support
+207,S0940,Low,0.755,Fees not up to date: offer a financial support check-in,Admission route linked with higher risk: offer a welcome check-in,Mature student: may need flexible study support
+208,S2849,Low,0.75,Credit transfer pattern: check study plan,Heavy semester 1 course load: check study plan,Mature student: may need flexible study support
+209,S3023,Low,0.746,Course with higher dropout: offer programme mentoring,Few semester 1 units passed: offer academic support,Admission route linked with higher risk: offer a welcome check-in
+210,S1631,Low,0.742,Mature student: may need flexible study support,Course with higher dropout: offer programme mentoring,Few semester 1 units passed: offer academic support
+211,S0368,Low,0.739,Few semester 1 units passed: offer academic support,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+212,S1338,Low,0.738,Fees not up to date: offer a financial support check-in,Outstanding payments: offer a financial support check-in,Admission route linked with higher risk: offer a welcome check-in
+213,S3413,Low,0.734,Few semester 1 units passed: offer academic support,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+214,S1595,Low,0.732,Few semester 1 units passed: offer academic support,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+215,S2790,Low,0.718,Few semester 1 units passed: offer academic support,Outstanding payments: offer a financial support check-in,Mature student: may need flexible study support
+216,S3243,Low,0.716,Few semester 1 units passed: offer academic support,Mature student: may need flexible study support,Admission route linked with higher risk: offer a welcome check-in
+217,S4082,Low,0.71,Few semester 1 units passed: offer academic support,Outstanding payments: offer a financial support check-in,No scholarship: check eligibility for financial aid
+218,S1273,Low,0.709,Few semester 1 units passed: offer academic support,Mature student: may need flexible study support,No scholarship: check eligibility for financial aid
+219,S1464,Low,0.702,Few semester 1 units passed: offer academic support,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+220,S3593,Low,0.7,Heavy semester 1 course load: check study plan,Credit transfer pattern: check study plan,Admission route linked with higher risk: offer a welcome check-in
+221,S3519,Low,0.7,Course with higher dropout: offer programme mentoring,Few semester 1 units passed: offer academic support,Credit transfer pattern: check study plan
+222,S4357,Low,0.699,Few semester 1 units passed: offer academic support,Mature student: may need flexible study support,Admission route linked with higher risk: offer a welcome check-in
+223,S2204,Low,0.699,Few semester 1 units passed: offer academic support,Mature student: may need flexible study support,Admission route linked with higher risk: offer a welcome check-in
+224,S1860,Low,0.697,Few semester 1 units passed: offer academic support,Credit transfer pattern: check study plan,Course with higher dropout: offer programme mentoring
+225,S3626,Low,0.696,Few semester 1 units passed: offer academic support,No scholarship: check eligibility for financial aid,Regional economy at entry (context only)
+226,S4147,Low,0.692,Mature student: may need flexible study support,Few semester 1 units passed: offer academic support,Admission route linked with higher risk: offer a welcome check-in
+227,S2275,Low,0.69,Few semester 1 units passed: offer academic support,Mature student: may need flexible study support,Admission route linked with higher risk: offer a welcome check-in
+228,S2595,Low,0.686,Few semester 1 units passed: offer academic support,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+229,S4120,Low,0.685,Course with higher dropout: offer programme mentoring,Few semester 1 units passed: offer academic support,Admission route linked with higher risk: offer a welcome check-in
+230,S1089,Low,0.684,Course with higher dropout: offer programme mentoring,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in
+231,S1221,Low,0.684,Few semester 1 units passed: offer academic support,Outstanding payments: offer a financial support check-in,Few semester 1 exams taken: check engagement
+232,S1300,Low,0.682,Course with higher dropout: offer programme mentoring,Few semester 1 units passed: offer academic support,Admission route linked with higher risk: offer a welcome check-in
+233,S2413,Low,0.677,Few semester 1 units passed: offer academic support,Mature student: may need flexible study support,Course with higher dropout: offer programme mentoring
+234,S3854,Low,0.675,Credit transfer pattern: check study plan,Heavy semester 1 course load: check study plan,Outstanding payments: offer a financial support check-in
+235,S2257,Low,0.672,Credit transfer pattern: check study plan,Heavy semester 1 course load: check study plan,Fees not up to date: offer a financial support check-in
+236,S4221,Low,0.668,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid
+237,S3824,Low,0.663,Course with higher dropout: offer programme mentoring,Few semester 1 units passed: offer academic support,Credit transfer pattern: check study plan
+238,S3472,Low,0.657,Fees not up to date: offer a financial support check-in,Outstanding payments: offer a financial support check-in,Admission route linked with higher risk: offer a welcome check-in
+239,S3280,Low,0.657,Few semester 1 units passed: offer academic support,Regional economy at entry (context only),Mature student: may need flexible study support
+240,S1530,Low,0.657,Fees not up to date: offer a financial support check-in,Heavy semester 1 course load: check study plan,Outstanding payments: offer a financial support check-in
+241,S3708,Low,0.649,Few semester 1 units passed: offer academic support,Few semester 1 exams taken: check engagement,Admission route linked with higher risk: offer a welcome check-in
+242,S2181,Low,0.646,Few semester 1 units passed: offer academic support,Regional economy at entry (context only),Few semester 1 exams taken: check engagement
+243,S3098,Low,0.643,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Regional economy at entry (context only)
+244,S3684,Low,0.641,Few semester 1 units passed: offer academic support,Outstanding payments: offer a financial support check-in,Admission route linked with higher risk: offer a welcome check-in
+245,S1128,Low,0.641,Fees not up to date: offer a financial support check-in,Outstanding payments: offer a financial support check-in,Housing situation linked with higher risk: check living arrangements
+246,S1850,Low,0.64,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid
+247,S3370,Low,0.639,Course with higher dropout: offer programme mentoring,Outstanding payments: offer a financial support check-in,Few semester 1 units passed: offer academic support
+248,S0001,Low,0.632,Few semester 1 units passed: offer academic support,Few semester 1 exams taken: check engagement,Course was a lower choice: check course fit
+249,S3325,Low,0.629,Few semester 1 units passed: offer academic support,Admission route linked with higher risk: offer a welcome check-in,Few semester 1 exams taken: check engagement
+250,S1114,Low,0.623,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Regional economy at entry (context only)
+251,S3204,Low,0.617,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in
+252,S0956,Low,0.617,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in
+253,S4355,Low,0.614,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in
+254,S2128,Low,0.612,Fees not up to date: offer a financial support check-in,Heavy semester 1 course load: check study plan,No scholarship: check eligibility for financial aid
+255,S1857,Low,0.609,Fees not up to date: offer a financial support check-in,Outstanding payments: offer a financial support check-in,Housing situation linked with higher risk: check living arrangements
+256,S2980,Low,0.608,Fees not up to date: offer a financial support check-in,Few semester 1 units passed: offer academic support,No scholarship: check eligibility for financial aid
+257,S0934,Low,0.603,Few semester 1 units passed: offer academic support,Admission route linked with higher risk: offer a welcome check-in,Mature student: may need flexible study support
+258,S3728,Low,0.602,Few semester 1 units passed: offer academic support,Course was a lower choice: check course fit,Course with higher dropout: offer programme mentoring
+259,S0388,Low,0.601,Credit transfer pattern: check study plan,Heavy semester 1 course load: check study plan,Course with higher dropout: offer programme mentoring
+260,S1421,Low,0.6,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+261,S3710,Low,0.599,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in
+262,S1467,Low,0.598,Few semester 1 units passed: offer academic support,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+263,S1395,Low,0.596,Outstanding payments: offer a financial support check-in,Course with higher dropout: offer programme mentoring,Course was a lower choice: check course fit
+264,S2406,Low,0.595,Fees not up to date: offer a financial support check-in,Mature student: may need flexible study support,Admission route linked with higher risk: offer a welcome check-in
+265,S2724,Low,0.593,Few semester 1 units passed: offer academic support,Admission route linked with higher risk: offer a welcome check-in,Regional economy at entry (context only)
+266,S2120,Low,0.586,Few semester 1 units passed: offer academic support,Few semester 1 exams taken: check engagement,Admission route linked with higher risk: offer a welcome check-in
+267,S4129,Low,0.584,Heavy semester 1 course load: check study plan,Regional economy at entry (context only),Course was a lower choice: check course fit
+268,S0963,Low,0.581,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid
+269,S2880,Low,0.58,Mature student: may need flexible study support,Few semester 1 units passed: offer academic support,Regional economy at entry (context only)
+270,S0488,Low,0.577,Credit transfer pattern: check study plan,Admission route linked with higher risk: offer a welcome check-in,Mature student: may need flexible study support
+271,S3629,Low,0.576,Few semester 1 units passed: offer academic support,Regional economy at entry (context only),Few semester 1 exams taken: check engagement
+272,S2232,Low,0.576,Few semester 1 units passed: offer academic support,Regional economy at entry (context only),Few semester 1 exams taken: check engagement
+273,S3219,Low,0.575,Credit transfer pattern: check study plan,Heavy semester 1 course load: check study plan,Regional economy at entry (context only)
+274,S1194,Low,0.575,Credit transfer pattern: check study plan,Heavy semester 1 course load: check study plan,Course with higher dropout: offer programme mentoring
+275,S4258,Low,0.574,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Course was a lower choice: check course fit
+276,S0886,Low,0.571,Credit transfer pattern: check study plan,Heavy semester 1 course load: check study plan,Course with higher dropout: offer programme mentoring
+277,S0073,Low,0.566,Few semester 1 units passed: offer academic support,Regional economy at entry (context only),Few semester 1 exams taken: check engagement
+278,S2765,Low,0.558,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in
+279,S0081,Low,0.557,Course with higher dropout: offer programme mentoring,Course was a lower choice: check course fit,No scholarship: check eligibility for financial aid
+280,S0342,Low,0.557,Few semester 1 units passed: offer academic support,Regional economy at entry (context only),Few semester 1 exams taken: check engagement
+281,S1073,Low,0.554,Course with higher dropout: offer programme mentoring,Few semester 1 units passed: offer academic support,No scholarship: check eligibility for financial aid
+282,S2489,Low,0.547,Few semester 1 units passed: offer academic support,Course was a lower choice: check course fit,Admission route linked with higher risk: offer a welcome check-in
+283,S1848,Low,0.546,Mature student: may need flexible study support,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring
+284,S3031,Low,0.543,Credit transfer pattern: check study plan,Heavy semester 1 course load: check study plan,Course with higher dropout: offer programme mentoring
+285,S0678,Low,0.542,Course with higher dropout: offer programme mentoring,Regional economy at entry (context only),No scholarship: check eligibility for financial aid
+286,S0745,Low,0.538,Mature student: may need flexible study support,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in
+287,S2350,Low,0.537,Mature student: may need flexible study support,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in
+288,S0223,Low,0.536,Course with higher dropout: offer programme mentoring,Few semester 1 units passed: offer academic support,No scholarship: check eligibility for financial aid
+289,S0192,Low,0.534,Few semester 1 units passed: offer academic support,No scholarship: check eligibility for financial aid,Regional economy at entry (context only)
+290,S4062,Low,0.532,Course with higher dropout: offer programme mentoring,Few semester 1 units passed: offer academic support,No scholarship: check eligibility for financial aid
+291,S0418,Low,0.531,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+292,S1357,Low,0.531,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in
+293,S4299,Low,0.53,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in
+294,S3491,Low,0.528,Few semester 1 units passed: offer academic support,Few semester 1 exams taken: check engagement,No scholarship: check eligibility for financial aid
+295,S0964,Low,0.526,Few semester 1 units passed: offer academic support,No scholarship: check eligibility for financial aid,Course was a lower choice: check course fit
+296,S1106,Low,0.525,Few semester 1 units passed: offer academic support,Few semester 1 exams taken: check engagement,No scholarship: check eligibility for financial aid
+297,S1334,Low,0.525,Few semester 1 units passed: offer academic support,Regional economy at entry (context only),No scholarship: check eligibility for financial aid
+298,S0568,Low,0.523,Few semester 1 units passed: offer academic support,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+299,S2587,Low,0.522,Few semester 1 units passed: offer academic support,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+300,S0626,Low,0.52,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+301,S2152,Low,0.515,Few semester 1 units passed: offer academic support,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+302,S2590,Low,0.515,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid,Course was a lower choice: check course fit
+303,S3265,Low,0.511,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+304,S3340,Low,0.51,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in
+305,S3238,Low,0.508,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid
+306,S2600,Low,0.507,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+307,S1741,Low,0.505,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in,Regional economy at entry (context only)
+308,S1536,Low,0.504,Mature student: may need flexible study support,Few semester 1 units passed: offer academic support,Credit transfer pattern: check study plan
+309,S1956,Low,0.502,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in,Heavy semester 1 course load: check study plan
+310,S2540,Low,0.495,Course with higher dropout: offer programme mentoring,Few semester 1 units passed: offer academic support,Admission route linked with higher risk: offer a welcome check-in
+311,S1336,Low,0.494,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+312,S0170,Low,0.492,Few semester 1 units passed: offer academic support,Regional economy at entry (context only),No scholarship: check eligibility for financial aid
+313,S1032,Low,0.487,Course with higher dropout: offer programme mentoring,Few semester 1 units passed: offer academic support,Regional economy at entry (context only)
+314,S4021,Low,0.486,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid
+315,S0574,Low,0.485,Few semester 1 units passed: offer academic support,Course was a lower choice: check course fit,Regional economy at entry (context only)
+316,S1635,Low,0.483,Mature student: may need flexible study support,Course with higher dropout: offer programme mentoring,Regional economy at entry (context only)
+317,S2017,Low,0.478,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+318,S0856,Low,0.476,Course with higher dropout: offer programme mentoring,Regional economy at entry (context only),No scholarship: check eligibility for financial aid
+319,S1437,Low,0.476,Few semester 1 units passed: offer academic support,Outstanding payments: offer a financial support check-in,No scholarship: check eligibility for financial aid
+320,S1890,Low,0.469,Few semester 1 units passed: offer academic support,Few semester 1 exams taken: check engagement,No scholarship: check eligibility for financial aid
+321,S1189,Low,0.465,Course with higher dropout: offer programme mentoring,Outstanding payments: offer a financial support check-in,Admission route linked with higher risk: offer a welcome check-in
+322,S1728,Low,0.464,Course with higher dropout: offer programme mentoring,Few semester 1 units passed: offer academic support,Regional economy at entry (context only)
+323,S1494,Low,0.461,Few semester 1 units passed: offer academic support,Admission route linked with higher risk: offer a welcome check-in,Course with higher dropout: offer programme mentoring
+324,S0873,Low,0.456,Credit transfer pattern: check study plan,Heavy semester 1 course load: check study plan,Regional economy at entry (context only)
+325,S2237,Low,0.455,Course with higher dropout: offer programme mentoring,Few semester 1 units passed: offer academic support,No scholarship: check eligibility for financial aid
+326,S0535,Low,0.453,Few semester 1 units passed: offer academic support,Regional economy at entry (context only),Few semester 1 exams taken: check engagement
+327,S1508,Low,0.451,Few semester 1 units passed: offer academic support,Few semester 1 exams taken: check engagement,No scholarship: check eligibility for financial aid
+328,S4031,Low,0.45,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+329,S3634,Low,0.448,Credit transfer pattern: check study plan,Heavy semester 1 course load: check study plan,Course with higher dropout: offer programme mentoring
+330,S2834,Low,0.446,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid
+331,S2471,Low,0.445,Course with higher dropout: offer programme mentoring,Regional economy at entry (context only),No scholarship: check eligibility for financial aid
+332,S3903,Low,0.445,Few semester 1 units passed: offer academic support,Mature student: may need flexible study support,Admission route linked with higher risk: offer a welcome check-in
+333,S1990,Low,0.443,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Course was a lower choice: check course fit
+334,S2970,Low,0.44,Mature student: may need flexible study support,Admission route linked with higher risk: offer a welcome check-in,Course with higher dropout: offer programme mentoring
+335,S4125,Low,0.44,Few semester 1 units passed: offer academic support,Housing situation linked with higher risk: check living arrangements,Regional economy at entry (context only)
+336,S2646,Low,0.439,Few semester 1 units passed: offer academic support,Few semester 1 exams taken: check engagement,No scholarship: check eligibility for financial aid
+337,S0063,Low,0.435,Few semester 1 units passed: offer academic support,Few semester 1 exams taken: check engagement,Admission route linked with higher risk: offer a welcome check-in
+338,S1882,Low,0.433,Few semester 1 units passed: offer academic support,Mature student: may need flexible study support,Admission route linked with higher risk: offer a welcome check-in
+339,S0134,Low,0.432,Course was a lower choice: check course fit,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in
+340,S1622,Low,0.43,Few semester 1 units passed: offer academic support,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+341,S1742,Low,0.425,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+342,S0146,Low,0.418,Course with higher dropout: offer programme mentoring,Course was a lower choice: check course fit,Admission route linked with higher risk: offer a welcome check-in
+343,S2287,Low,0.416,Mature student: may need flexible study support,Course with higher dropout: offer programme mentoring,Regional economy at entry (context only)
+344,S1795,Low,0.413,Few semester 1 units passed: offer academic support,Heavy semester 1 course load: check study plan,Regional economy at entry (context only)
+345,S0495,Low,0.41,Course with higher dropout: offer programme mentoring,Heavy semester 1 course load: check study plan,Regional economy at entry (context only)
+346,S0361,Low,0.41,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+347,S3613,Low,0.406,Few semester 1 units passed: offer academic support,Credit transfer pattern: check study plan,No scholarship: check eligibility for financial aid
+348,S3160,Low,0.405,Few semester 1 units passed: offer academic support,Housing situation linked with higher risk: check living arrangements,Course with higher dropout: offer programme mentoring
+349,S4264,Low,0.398,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in
+350,S1671,Low,0.396,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in
+351,S2699,Low,0.396,Credit transfer pattern: check study plan,Regional economy at entry (context only),Heavy semester 1 course load: check study plan
+352,S2876,Low,0.394,Credit transfer pattern: check study plan,Heavy semester 1 course load: check study plan,Mature student: may need flexible study support
+353,S1804,Low,0.391,Credit transfer pattern: check study plan,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid
+354,S0575,Low,0.388,Few semester 1 units passed: offer academic support,Few semester 1 exams taken: check engagement,No scholarship: check eligibility for financial aid
+355,S3184,Low,0.388,Few semester 1 units passed: offer academic support,Admission route linked with higher risk: offer a welcome check-in,Mature student: may need flexible study support
+356,S2613,Low,0.387,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+357,S3761,Low,0.382,Credit transfer pattern: check study plan,Heavy semester 1 course load: check study plan,Mature student: may need flexible study support
+358,S0751,Low,0.381,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid
+359,S4266,Low,0.38,Course with higher dropout: offer programme mentoring,Regional economy at entry (context only),Course was a lower choice: check course fit
+360,S2316,Low,0.379,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+361,S0642,Low,0.378,Few semester 1 units passed: offer academic support,Course was a lower choice: check course fit,No scholarship: check eligibility for financial aid
+362,S4190,Low,0.377,Heavy semester 1 course load: check study plan,Credit transfer pattern: check study plan,Course with higher dropout: offer programme mentoring
+363,S1051,Low,0.375,Few semester 1 units passed: offer academic support,Few semester 1 exams taken: check engagement,Regional economy at entry (context only)
+364,S1193,Low,0.375,Few semester 1 units passed: offer academic support,Few semester 1 exams taken: check engagement,Regional economy at entry (context only)
+365,S3949,Low,0.374,Mature student: may need flexible study support,Admission route linked with higher risk: offer a welcome check-in,Course with higher dropout: offer programme mentoring
+366,S0870,Low,0.372,Few semester 1 units passed: offer academic support,Few semester 1 exams taken: check engagement,No scholarship: check eligibility for financial aid
+367,S0487,Low,0.369,Credit transfer pattern: check study plan,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid
+368,S2675,Low,0.367,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in
+369,S4134,Low,0.366,Course with higher dropout: offer programme mentoring,Regional economy at entry (context only),No scholarship: check eligibility for financial aid
+370,S3757,Low,0.364,Mature student: may need flexible study support,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+371,S0819,Low,0.364,Fees not up to date: offer a financial support check-in,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in
+372,S1121,Low,0.363,Few semester 1 units passed: offer academic support,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+373,S2269,Low,0.362,Few semester 1 units passed: offer academic support,Regional economy at entry (context only),Heavy semester 1 course load: check study plan
+374,S2869,Low,0.361,Mature student: may need flexible study support,Few semester 1 units passed: offer academic support,Admission route linked with higher risk: offer a welcome check-in
+375,S2998,Low,0.359,Few semester 1 units passed: offer academic support,Regional economy at entry (context only),Admission route linked with higher risk: offer a welcome check-in
+376,S4138,Low,0.358,Course with higher dropout: offer programme mentoring,Mature student: may need flexible study support,Admission route linked with higher risk: offer a welcome check-in
+377,S0445,Low,0.355,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in
+378,S1227,Low,0.355,Few semester 1 units passed: offer academic support,No scholarship: check eligibility for financial aid,Few semester 1 exams taken: check engagement
+379,S2385,Low,0.354,Few semester 1 units passed: offer academic support,Admission route linked with higher risk: offer a welcome check-in,Regional economy at entry (context only)
+380,S2250,Low,0.354,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+381,S3607,Low,0.351,Credit transfer pattern: check study plan,Heavy semester 1 course load: check study plan,No scholarship: check eligibility for financial aid
+382,S3462,Low,0.351,Heavy semester 1 course load: check study plan,Mature student: may need flexible study support,No scholarship: check eligibility for financial aid
+383,S4309,Low,0.349,Few semester 1 units passed: offer academic support,Few semester 1 exams taken: check engagement,No scholarship: check eligibility for financial aid
+384,S2672,Low,0.349,Mature student: may need flexible study support,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in
+385,S2870,Low,0.349,Mature student: may need flexible study support,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in
+386,S3779,Low,0.347,Few semester 1 units passed: offer academic support,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+387,S1428,Low,0.345,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+388,S2682,Low,0.343,Mature student: may need flexible study support,Regional economy at entry (context only),Admission route linked with higher risk: offer a welcome check-in
+389,S1545,Low,0.342,Few semester 1 units passed: offer academic support,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+390,S4306,Low,0.341,Few semester 1 units passed: offer academic support,Course was a lower choice: check course fit,Regional economy at entry (context only)
+391,S2342,Low,0.34,Few semester 1 units passed: offer academic support,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+392,S3174,Low,0.339,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in,Heavy semester 1 course load: check study plan
+393,S2252,Low,0.336,Credit transfer pattern: check study plan,Heavy semester 1 course load: check study plan,No scholarship: check eligibility for financial aid
+394,S2219,Low,0.336,Course with higher dropout: offer programme mentoring,Previous qualification route: offer study skills support,Admission route linked with higher risk: offer a welcome check-in
+395,S2497,Low,0.333,Few semester 1 units passed: offer academic support,Few semester 1 exams taken: check engagement,Low semester 1 grades: offer tutoring
+396,S0536,Low,0.333,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Regional economy at entry (context only)
+397,S4127,Low,0.333,Few semester 1 units passed: offer academic support,No scholarship: check eligibility for financial aid,Course was a lower choice: check course fit
+398,S2347,Low,0.329,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Regional economy at entry (context only)
+399,S0775,Low,0.326,Few semester 1 units passed: offer academic support,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+400,S1486,Low,0.325,Few semester 1 units passed: offer academic support,Admission route linked with higher risk: offer a welcome check-in,Regional economy at entry (context only)
+401,S1578,Low,0.325,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in
+402,S3738,Low,0.324,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid,Regional economy at entry (context only)
+403,S0995,Low,0.32,Admission route linked with higher risk: offer a welcome check-in,Mature student: may need flexible study support,No scholarship: check eligibility for financial aid
+404,S1507,Low,0.32,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Regional economy at entry (context only)
+405,S4024,Low,0.319,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in,Mature student: may need flexible study support
+406,S2381,Low,0.318,Course with higher dropout: offer programme mentoring,Regional economy at entry (context only),Admission route linked with higher risk: offer a welcome check-in
+407,S0888,Low,0.315,Credit transfer pattern: check study plan,Mature student: may need flexible study support,Heavy semester 1 course load: check study plan
+408,S0663,Low,0.313,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in,Regional economy at entry (context only)
+409,S1764,Low,0.31,Few semester 1 units passed: offer academic support,Outstanding payments: offer a financial support check-in,No scholarship: check eligibility for financial aid
+410,S1154,Low,0.31,Regional economy at entry (context only),Heavy semester 1 course load: check study plan,No scholarship: check eligibility for financial aid
+411,S2414,Low,0.309,Mature student: may need flexible study support,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+412,S0546,Low,0.306,Few semester 1 units passed: offer academic support,Regional economy at entry (context only),No scholarship: check eligibility for financial aid
+413,S1396,Low,0.306,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in,Housing situation linked with higher risk: check living arrangements
+414,S3391,Low,0.304,Course with higher dropout: offer programme mentoring,Outstanding payments: offer a financial support check-in,Regional economy at entry (context only)
+415,S4178,Low,0.304,Outstanding payments: offer a financial support check-in,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+416,S3424,Low,0.302,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in,Mature student: may need flexible study support
+417,S2545,Low,0.302,Few semester 1 units passed: offer academic support,Regional economy at entry (context only),No scholarship: check eligibility for financial aid
+418,S0630,Low,0.301,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+419,S4236,Low,0.3,Few semester 1 units passed: offer academic support,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+420,S1866,Low,0.299,Course with higher dropout: offer programme mentoring,Regional economy at entry (context only),Admission route linked with higher risk: offer a welcome check-in
+421,S4269,Low,0.296,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Regional economy at entry (context only)
+422,S3783,Low,0.294,Course with higher dropout: offer programme mentoring,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in
+423,S4339,Low,0.292,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Few semester 1 exams taken: check engagement
+424,S2278,Low,0.29,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+425,S1170,Low,0.29,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid
+426,S1390,Low,0.289,Few semester 1 units passed: offer academic support,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+427,S1217,Low,0.288,Regional economy at entry (context only),Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+428,S2852,Low,0.285,Outstanding payments: offer a financial support check-in,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid
+429,S0326,Low,0.284,Course with higher dropout: offer programme mentoring,Regional economy at entry (context only),No scholarship: check eligibility for financial aid
+430,S0947,Low,0.283,Outstanding payments: offer a financial support check-in,Regional economy at entry (context only),No scholarship: check eligibility for financial aid
+431,S3403,Low,0.281,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid,Regional economy at entry (context only)
+432,S0801,Low,0.279,Fees not up to date: offer a financial support check-in,Housing situation linked with higher risk: check living arrangements,Course with higher dropout: offer programme mentoring
+433,S2598,Low,0.277,Few semester 1 units passed: offer academic support,Few semester 1 exams taken: check engagement,Regional economy at entry (context only)
+434,S4079,Low,0.276,Mature student: may need flexible study support,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in
+435,S0836,Low,0.275,Few semester 1 units passed: offer academic support,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+436,S0181,Low,0.274,Credit transfer pattern: check study plan,Heavy semester 1 course load: check study plan,Course with higher dropout: offer programme mentoring
+437,S2735,Low,0.273,Course with higher dropout: offer programme mentoring,Course was a lower choice: check course fit,Housing situation linked with higher risk: check living arrangements
+438,S0381,Low,0.271,Regional economy at entry (context only),Admission route linked with higher risk: offer a welcome check-in,Heavy semester 1 course load: check study plan
+439,S4320,Low,0.271,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in,Housing situation linked with higher risk: check living arrangements
+440,S2358,Low,0.27,Few semester 1 units passed: offer academic support,Regional economy at entry (context only),No scholarship: check eligibility for financial aid
+441,S0430,Low,0.269,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+442,S2170,Low,0.268,Regional economy at entry (context only),Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in
+443,S2958,Low,0.268,Credit transfer pattern: check study plan,Heavy semester 1 course load: check study plan,Mature student: may need flexible study support
+444,S3091,Low,0.267,Few semester 1 units passed: offer academic support,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+445,S0686,Low,0.267,Credit transfer pattern: check study plan,Heavy semester 1 course load: check study plan,Mature student: may need flexible study support
+446,S0912,Low,0.266,Few semester 1 units passed: offer academic support,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+447,S2003,Low,0.265,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in,Mature student: may need flexible study support
+448,S3842,Low,0.265,Few semester 1 units passed: offer academic support,Regional economy at entry (context only),No scholarship: check eligibility for financial aid
+449,S2769,Low,0.265,Regional economy at entry (context only),Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+450,S4000,Low,0.264,Course was a lower choice: check course fit,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in
+451,S0565,Low,0.263,Previous qualification route: offer study skills support,Course was a lower choice: check course fit,No scholarship: check eligibility for financial aid
+452,S0281,Low,0.258,Few semester 1 units passed: offer academic support,Regional economy at entry (context only),Housing situation linked with higher risk: check living arrangements
+453,S3210,Low,0.258,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid,Course with higher dropout: offer programme mentoring
+454,S2942,Low,0.257,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in,Heavy semester 1 course load: check study plan
+455,S1498,Low,0.257,Regional economy at entry (context only),Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in
+456,S1609,Low,0.255,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+457,S3679,Low,0.254,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in,Regional economy at entry (context only)
+458,S0648,Low,0.254,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+459,S4378,Low,0.254,Credit transfer pattern: check study plan,Heavy semester 1 course load: check study plan,Course with higher dropout: offer programme mentoring
+460,S1082,Low,0.253,Course with higher dropout: offer programme mentoring,Housing situation linked with higher risk: check living arrangements,Regional economy at entry (context only)
+461,S3050,Low,0.253,Few semester 1 units passed: offer academic support,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+462,S1207,Low,0.253,Credit transfer pattern: check study plan,Heavy semester 1 course load: check study plan,Outstanding payments: offer a financial support check-in
+463,S3441,Low,0.253,Course with higher dropout: offer programme mentoring,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in
+464,S4189,Low,0.251,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid
+465,S2431,Low,0.251,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,Regional economy at entry (context only)
+466,S1588,Low,0.25,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+467,S1472,Low,0.248,Few semester 1 units passed: offer academic support,Regional economy at entry (context only),No scholarship: check eligibility for financial aid
+468,S2051,Low,0.248,Few semester 1 units passed: offer academic support,Regional economy at entry (context only),No scholarship: check eligibility for financial aid
+469,S3467,Low,0.247,Few semester 1 units passed: offer academic support,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+470,S3701,Low,0.247,Regional economy at entry (context only),Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+471,S2164,Low,0.246,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+472,S2607,Low,0.245,Credit transfer pattern: check study plan,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+473,S2184,Low,0.243,Heavy semester 1 course load: check study plan,Credit transfer pattern: check study plan,Course with higher dropout: offer programme mentoring
+474,S3149,Low,0.242,Regional economy at entry (context only),Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+475,S2625,Low,0.241,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid,Course was a lower choice: check course fit
+476,S3327,Low,0.239,Credit transfer pattern: check study plan,Heavy semester 1 course load: check study plan,Course with higher dropout: offer programme mentoring
+477,S1104,Low,0.239,Heavy semester 1 course load: check study plan,Credit transfer pattern: check study plan,No scholarship: check eligibility for financial aid
+478,S2122,Low,0.239,Outstanding payments: offer a financial support check-in,Regional economy at entry (context only),No scholarship: check eligibility for financial aid
+479,S1596,Low,0.238,Few semester 1 units passed: offer academic support,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid
+480,S1202,Low,0.235,Mature student: may need flexible study support,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+481,S1465,Low,0.233,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+482,S2556,Low,0.232,Few semester 1 units passed: offer academic support,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+483,S4028,Low,0.23,Heavy semester 1 course load: check study plan,Course was a lower choice: check course fit,No scholarship: check eligibility for financial aid
+484,S1233,Low,0.23,Admission route linked with higher risk: offer a welcome check-in,Heavy semester 1 course load: check study plan,No scholarship: check eligibility for financial aid
+485,S2428,Low,0.23,Mature student: may need flexible study support,Admission route linked with higher risk: offer a welcome check-in,Course with higher dropout: offer programme mentoring
+486,S2084,Low,0.228,Course with higher dropout: offer programme mentoring,Regional economy at entry (context only),No scholarship: check eligibility for financial aid
+487,S1119,Low,0.228,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in,Heavy semester 1 course load: check study plan
+488,S3975,Low,0.228,Few semester 1 units passed: offer academic support,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+489,S1826,Low,0.226,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+490,S4393,Low,0.226,Few semester 1 units passed: offer academic support,No scholarship: check eligibility for financial aid,Few semester 1 exams taken: check engagement
+491,S2989,Low,0.225,Fees not up to date: offer a financial support check-in,Heavy semester 1 course load: check study plan,Credit transfer pattern: check study plan
+492,S3743,Low,0.225,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in,Housing situation linked with higher risk: check living arrangements
+493,S0004,Low,0.223,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+494,S0662,Low,0.223,Heavy semester 1 course load: check study plan,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+495,S2801,Low,0.222,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+496,S1253,Low,0.221,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in,Housing situation linked with higher risk: check living arrangements
+497,S1480,Low,0.221,Few semester 1 units passed: offer academic support,Housing situation linked with higher risk: check living arrangements,Regional economy at entry (context only)
+498,S1252,Low,0.22,Course with higher dropout: offer programme mentoring,Regional economy at entry (context only),No scholarship: check eligibility for financial aid
+499,S1448,Low,0.219,Few semester 1 units passed: offer academic support,Admission route linked with higher risk: offer a welcome check-in,Housing situation linked with higher risk: check living arrangements
+500,S3007,Low,0.218,Few semester 1 units passed: offer academic support,No scholarship: check eligibility for financial aid,Course was a lower choice: check course fit
+501,S0231,Low,0.218,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+502,S0780,Low,0.217,Course with higher dropout: offer programme mentoring,Regional economy at entry (context only),Admission route linked with higher risk: offer a welcome check-in
+503,S2903,Low,0.216,Course with higher dropout: offer programme mentoring,Mature student: may need flexible study support,Admission route linked with higher risk: offer a welcome check-in
+504,S2356,Low,0.216,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+505,S3171,Low,0.215,Few semester 1 units passed: offer academic support,Admission route linked with higher risk: offer a welcome check-in,Housing situation linked with higher risk: check living arrangements
+506,S2973,Low,0.215,Few semester 1 units passed: offer academic support,No scholarship: check eligibility for financial aid,Regional economy at entry (context only)
+507,S2831,Low,0.213,Course was a lower choice: check course fit,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+508,S3005,Low,0.213,Outstanding payments: offer a financial support check-in,Admission route linked with higher risk: offer a welcome check-in,Housing situation linked with higher risk: check living arrangements
+509,S1621,Low,0.212,Admission route linked with higher risk: offer a welcome check-in,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid
+510,S2148,Low,0.211,Course with higher dropout: offer programme mentoring,Course was a lower choice: check course fit,No scholarship: check eligibility for financial aid
+511,S0206,Low,0.211,Few semester 1 units passed: offer academic support,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+512,S0920,Low,0.211,Mature student: may need flexible study support,Admission route linked with higher risk: offer a welcome check-in,Regional economy at entry (context only)
+513,S1653,Low,0.211,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+514,S0301,Low,0.209,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+515,S3682,Low,0.207,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid,Mature student: may need flexible study support
+516,S3576,Low,0.206,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid,Few semester 1 exams taken: check engagement
+517,S0508,Low,0.206,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+518,S1514,Low,0.205,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+519,S3557,Low,0.205,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+520,S1254,Low,0.204,Few semester 1 units passed: offer academic support,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+521,S0507,Low,0.203,Regional economy at entry (context only),Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in
+522,S1169,Low,0.202,Course with higher dropout: offer programme mentoring,Regional economy at entry (context only),Admission route linked with higher risk: offer a welcome check-in
+523,S1492,Low,0.201,Course with higher dropout: offer programme mentoring,Regional economy at entry (context only),No scholarship: check eligibility for financial aid
+524,S2165,Low,0.201,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+525,S4279,Low,0.2,Outstanding payments: offer a financial support check-in,Course with higher dropout: offer programme mentoring,Housing situation linked with higher risk: check living arrangements
+526,S2835,Low,0.199,Admission route linked with higher risk: offer a welcome check-in,Regional economy at entry (context only),No scholarship: check eligibility for financial aid
+527,S0168,Low,0.198,Admission route linked with higher risk: offer a welcome check-in,Regional economy at entry (context only),No scholarship: check eligibility for financial aid
+528,S2650,Low,0.198,Heavy semester 1 course load: check study plan,No scholarship: check eligibility for financial aid,Regional economy at entry (context only)
+529,S0347,Low,0.198,Heavy semester 1 course load: check study plan,Credit transfer pattern: check study plan,Mature student: may need flexible study support
+530,S3658,Low,0.197,Heavy semester 1 course load: check study plan,Course was a lower choice: check course fit,Regional economy at entry (context only)
+531,S3691,Low,0.197,Course was a lower choice: check course fit,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+532,S0987,Low,0.197,Previous qualification route: offer study skills support,Regional economy at entry (context only),Admission route linked with higher risk: offer a welcome check-in
+533,S3582,Low,0.196,Outstanding payments: offer a financial support check-in,Course with higher dropout: offer programme mentoring,Heavy semester 1 course load: check study plan
+534,S1028,Low,0.196,Course with higher dropout: offer programme mentoring,Course was a lower choice: check course fit,Regional economy at entry (context only)
+535,S1533,Low,0.195,Mature student: may need flexible study support,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid
+536,S2177,Low,0.194,Regional economy at entry (context only),No scholarship: check eligibility for financial aid,Course was a lower choice: check course fit
+537,S4227,Low,0.194,Few semester 1 units passed: offer academic support,Admission route linked with higher risk: offer a welcome check-in,Housing situation linked with higher risk: check living arrangements
+538,S3102,Low,0.194,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid,Course was a lower choice: check course fit
+539,S0364,Low,0.191,Credit transfer pattern: check study plan,Heavy semester 1 course load: check study plan,Housing situation linked with higher risk: check living arrangements
+540,S2415,Low,0.189,Credit transfer pattern: check study plan,Heavy semester 1 course load: check study plan,No scholarship: check eligibility for financial aid
+541,S1076,Low,0.189,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+542,S1101,Low,0.188,Few semester 1 units passed: offer academic support,Previous qualification route: offer study skills support,No scholarship: check eligibility for financial aid
+543,S4285,Low,0.188,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in,Heavy semester 1 course load: check study plan
+544,S4091,Low,0.187,Mature student: may need flexible study support,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+545,S0165,Low,0.187,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+546,S0707,Low,0.187,Credit transfer pattern: check study plan,Heavy semester 1 course load: check study plan,Mature student: may need flexible study support
+547,S2444,Low,0.187,Regional economy at entry (context only),Mature student: may need flexible study support,Admission route linked with higher risk: offer a welcome check-in
+548,S1814,Low,0.185,Regional economy at entry (context only),No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+549,S1685,Low,0.184,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+550,S0172,Low,0.184,Course with higher dropout: offer programme mentoring,Regional economy at entry (context only),Heavy semester 1 course load: check study plan
+551,S2512,Low,0.183,Few semester 1 units passed: offer academic support,Heavy semester 1 course load: check study plan,No scholarship: check eligibility for financial aid
+552,S2098,Low,0.181,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements,Regional economy at entry (context only)
+553,S1488,Low,0.179,Regional economy at entry (context only),Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in
+554,S3560,Low,0.179,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+555,S1722,Low,0.178,Course with higher dropout: offer programme mentoring,Regional economy at entry (context only),Housing situation linked with higher risk: check living arrangements
+556,S2340,Low,0.177,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid,Few semester 1 exams taken: check engagement
+557,S2180,Low,0.175,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+558,S3674,Low,0.175,Outstanding payments: offer a financial support check-in,Mature student: may need flexible study support,Admission route linked with higher risk: offer a welcome check-in
+559,S0722,Low,0.174,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid,Regional economy at entry (context only)
+560,S0875,Low,0.172,Outstanding payments: offer a financial support check-in,No scholarship: check eligibility for financial aid,Few semester 1 exams taken: check engagement
+561,S3767,Low,0.171,Admission route linked with higher risk: offer a welcome check-in,Regional economy at entry (context only),Housing situation linked with higher risk: check living arrangements
+562,S1980,Low,0.17,Course with higher dropout: offer programme mentoring,Housing situation linked with higher risk: check living arrangements,Regional economy at entry (context only)
+563,S0222,Low,0.169,Course with higher dropout: offer programme mentoring,Course was a lower choice: check course fit,Few semester 1 exams taken: check engagement
+564,S2692,Low,0.168,Regional economy at entry (context only),No scholarship: check eligibility for financial aid,Few semester 1 exams taken: check engagement
+565,S0284,Low,0.168,Regional economy at entry (context only),Course with higher dropout: offer programme mentoring,Few semester 1 exams taken: check engagement
+566,S4319,Low,0.168,Fees not up to date: offer a financial support check-in,Heavy semester 1 course load: check study plan,Credit transfer pattern: check study plan
+567,S2760,Low,0.167,Few semester 1 units passed: offer academic support,No scholarship: check eligibility for financial aid,Regional economy at entry (context only)
+568,S1412,Low,0.166,Few semester 1 units passed: offer academic support,Housing situation linked with higher risk: check living arrangements,Course was a lower choice: check course fit
+569,S0674,Low,0.166,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements,Regional economy at entry (context only)
+570,S4368,Low,0.165,Regional economy at entry (context only),Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+571,S2629,Low,0.164,Few semester 1 units passed: offer academic support,Regional economy at entry (context only),
+572,S2043,Low,0.164,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+573,S2988,Low,0.163,Mature student: may need flexible study support,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+574,S1371,Low,0.16,Previous qualification route: offer study skills support,Admission route linked with higher risk: offer a welcome check-in,Mature student: may need flexible study support
+575,S1524,Low,0.159,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid,Few semester 1 exams taken: check engagement
+576,S2710,Low,0.159,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in,Heavy semester 1 course load: check study plan
+577,S4106,Low,0.159,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements,Few semester 1 exams taken: check engagement
+578,S3958,Low,0.158,Few semester 1 units passed: offer academic support,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+579,S3754,Low,0.158,Previous qualification route: offer study skills support,Heavy semester 1 course load: check study plan,No scholarship: check eligibility for financial aid
+580,S3976,Low,0.158,Regional economy at entry (context only),Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in
+581,S4392,Low,0.158,Regional economy at entry (context only),Mature student: may need flexible study support,Admission route linked with higher risk: offer a welcome check-in
+582,S4220,Low,0.158,No scholarship: check eligibility for financial aid,Course was a lower choice: check course fit,Housing situation linked with higher risk: check living arrangements
+583,S1859,Low,0.157,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid,Course was a lower choice: check course fit
+584,S4207,Low,0.156,Course with higher dropout: offer programme mentoring,Regional economy at entry (context only),Housing situation linked with higher risk: check living arrangements
+585,S3039,Low,0.155,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+586,S2635,Low,0.155,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+587,S2579,Low,0.154,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+588,S3202,Low,0.154,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+589,S4293,Low,0.154,Mature student: may need flexible study support,Admission route linked with higher risk: offer a welcome check-in,Heavy semester 1 course load: check study plan
+590,S4338,Low,0.154,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements,Regional economy at entry (context only)
+591,S4022,Low,0.153,Heavy semester 1 course load: check study plan,Credit transfer pattern: check study plan,Regional economy at entry (context only)
+592,S2384,Low,0.152,Heavy semester 1 course load: check study plan,Credit transfer pattern: check study plan,Outstanding payments: offer a financial support check-in
+593,S2784,Low,0.151,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements,Few semester 1 exams taken: check engagement
+594,S3971,Low,0.151,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements,Regional economy at entry (context only)
+595,S3004,Low,0.151,Course with higher dropout: offer programme mentoring,Regional economy at entry (context only),Heavy semester 1 course load: check study plan
+596,S0994,Low,0.151,Credit transfer pattern: check study plan,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+597,S2534,Low,0.15,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in,Housing situation linked with higher risk: check living arrangements
+598,S3759,Low,0.15,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements,Regional economy at entry (context only)
+599,S4298,Low,0.149,Course with higher dropout: offer programme mentoring,Few semester 1 exams taken: check engagement,Regional economy at entry (context only)
+600,S4367,Low,0.148,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+601,S1166,Low,0.147,Credit transfer pattern: check study plan,Heavy semester 1 course load: check study plan,Mature student: may need flexible study support
+602,S0267,Low,0.146,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+603,S0401,Low,0.144,Admission route linked with higher risk: offer a welcome check-in,Course was a lower choice: check course fit,Course with higher dropout: offer programme mentoring
+604,S0840,Low,0.143,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements,Few semester 1 exams taken: check engagement
+605,S3181,Low,0.142,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid,Course with higher dropout: offer programme mentoring
+606,S0048,Low,0.142,Course was a lower choice: check course fit,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in
+607,S2114,Low,0.142,Outstanding payments: offer a financial support check-in,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+608,S1142,Low,0.141,Course was a lower choice: check course fit,Admission route linked with higher risk: offer a welcome check-in,Few semester 1 exams taken: check engagement
+609,S0541,Low,0.141,Regional economy at entry (context only),Admission route linked with higher risk: offer a welcome check-in,Heavy semester 1 course load: check study plan
+610,S3887,Low,0.141,Course with higher dropout: offer programme mentoring,Housing situation linked with higher risk: check living arrangements,Few semester 1 exams taken: check engagement
+611,S4287,Low,0.14,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements,Few semester 1 exams taken: check engagement
+612,S2860,Low,0.139,Mature student: may need flexible study support,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+613,S4113,Low,0.139,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+614,S3260,Low,0.138,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+615,S1004,Low,0.137,Admission route linked with higher risk: offer a welcome check-in,Housing situation linked with higher risk: check living arrangements,Regional economy at entry (context only)
+616,S0897,Low,0.136,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+617,S3283,Low,0.136,Credit transfer pattern: check study plan,Heavy semester 1 course load: check study plan,Mature student: may need flexible study support
+618,S1928,Low,0.135,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in,Regional economy at entry (context only)
+619,S4102,Low,0.135,Course was a lower choice: check course fit,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+620,S3807,Low,0.135,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements,Course was a lower choice: check course fit
+621,S4290,Low,0.134,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements,Regional economy at entry (context only)
+622,S2251,Low,0.134,Credit transfer pattern: check study plan,Regional economy at entry (context only),No scholarship: check eligibility for financial aid
+623,S4150,Low,0.134,Credit transfer pattern: check study plan,Heavy semester 1 course load: check study plan,No scholarship: check eligibility for financial aid
+624,S1427,Low,0.134,Credit transfer pattern: check study plan,Regional economy at entry (context only),No scholarship: check eligibility for financial aid
+625,S0451,Low,0.133,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+626,S1904,Low,0.132,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+627,S3694,Low,0.132,Course was a lower choice: check course fit,Admission route linked with higher risk: offer a welcome check-in,Housing situation linked with higher risk: check living arrangements
+628,S0479,Low,0.131,Regional economy at entry (context only),Heavy semester 1 course load: check study plan,No scholarship: check eligibility for financial aid
+629,S2149,Low,0.13,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements,Few semester 1 exams taken: check engagement
+630,S2515,Low,0.13,Course with higher dropout: offer programme mentoring,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+631,S0130,Low,0.13,Course was a lower choice: check course fit,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in
+632,S2221,Low,0.13,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+633,S2642,Low,0.129,Course with higher dropout: offer programme mentoring,Regional economy at entry (context only),Housing situation linked with higher risk: check living arrangements
+634,S0959,Low,0.129,Regional economy at entry (context only),Housing situation linked with higher risk: check living arrangements,Few semester 1 exams taken: check engagement
+635,S0697,Low,0.129,Mature student: may need flexible study support,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+636,S1634,Low,0.129,Credit transfer pattern: check study plan,Heavy semester 1 course load: check study plan,Mature student: may need flexible study support
+637,S1978,Low,0.128,Credit transfer pattern: check study plan,Regional economy at entry (context only),No scholarship: check eligibility for financial aid
+638,S0141,Low,0.127,Heavy semester 1 course load: check study plan,Course was a lower choice: check course fit,No scholarship: check eligibility for financial aid
+639,S1158,Low,0.127,Course with higher dropout: offer programme mentoring,Course was a lower choice: check course fit,Housing situation linked with higher risk: check living arrangements
+640,S4333,Low,0.126,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements,Regional economy at entry (context only)
+641,S0682,Low,0.126,Credit transfer pattern: check study plan,Outstanding payments: offer a financial support check-in,Regional economy at entry (context only)
+642,S3592,Low,0.126,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+643,S2049,Low,0.125,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in,Regional economy at entry (context only)
+644,S2106,Low,0.125,Regional economy at entry (context only),Heavy semester 1 course load: check study plan,
+645,S4196,Low,0.125,Course with higher dropout: offer programme mentoring,Course was a lower choice: check course fit,Housing situation linked with higher risk: check living arrangements
+646,S1163,Low,0.124,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+647,S3556,Low,0.124,Regional economy at entry (context only),No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+648,S0129,Low,0.123,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+649,S1454,Low,0.123,Admission route linked with higher risk: offer a welcome check-in,Heavy semester 1 course load: check study plan,Housing situation linked with higher risk: check living arrangements
+650,S1636,Low,0.123,Regional economy at entry (context only),Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in
+651,S1954,Low,0.122,Course with higher dropout: offer programme mentoring,Course was a lower choice: check course fit,Housing situation linked with higher risk: check living arrangements
+652,S4153,Low,0.122,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements,Course was a lower choice: check course fit
+653,S2695,Low,0.121,Course with higher dropout: offer programme mentoring,Regional economy at entry (context only),Few semester 1 exams taken: check engagement
+654,S1852,Low,0.121,No scholarship: check eligibility for financial aid,Regional economy at entry (context only),
+655,S0138,Low,0.121,Outstanding payments: offer a financial support check-in,Course with higher dropout: offer programme mentoring,Few semester 1 exams taken: check engagement
+656,S1353,Low,0.12,No scholarship: check eligibility for financial aid,Regional economy at entry (context only),Course with higher dropout: offer programme mentoring
+657,S0018,Low,0.119,Regional economy at entry (context only),Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in
+658,S0316,Low,0.119,No scholarship: check eligibility for financial aid,Few semester 1 exams taken: check engagement,Regional economy at entry (context only)
+659,S0258,Low,0.118,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid,Course was a lower choice: check course fit
+660,S0286,Low,0.117,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+661,S0781,Low,0.117,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in,Housing situation linked with higher risk: check living arrangements
+662,S0209,Low,0.116,Regional economy at entry (context only),No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+663,S0221,Low,0.116,Few semester 1 units passed: offer academic support,Few semester 1 exams taken: check engagement,Regional economy at entry (context only)
+664,S2575,Low,0.116,Course with higher dropout: offer programme mentoring,Housing situation linked with higher risk: check living arrangements,Course was a lower choice: check course fit
+665,S0545,Low,0.116,Admission route linked with higher risk: offer a welcome check-in,Housing situation linked with higher risk: check living arrangements,Few semester 1 exams taken: check engagement
+666,S0699,Low,0.115,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements,Regional economy at entry (context only)
+667,S3433,Low,0.114,Course with higher dropout: offer programme mentoring,Housing situation linked with higher risk: check living arrangements,Regional economy at entry (context only)
+668,S0026,Low,0.114,Outstanding payments: offer a financial support check-in,Housing situation linked with higher risk: check living arrangements,Few semester 1 exams taken: check engagement
+669,S1936,Low,0.114,Course was a lower choice: check course fit,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in
+670,S1710,Low,0.114,Heavy semester 1 course load: check study plan,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+671,S1610,Low,0.114,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements,Course with higher dropout: offer programme mentoring
+672,S2365,Low,0.114,Few semester 1 units passed: offer academic support,Regional economy at entry (context only),
+673,S2050,Low,0.114,Heavy semester 1 course load: check study plan,No scholarship: check eligibility for financial aid,Course was a lower choice: check course fit
+674,S2890,Low,0.114,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in,Course was a lower choice: check course fit
+675,S4377,Low,0.113,Course was a lower choice: check course fit,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in
+676,S2155,Low,0.112,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements,Course with higher dropout: offer programme mentoring
+677,S0851,Low,0.111,Regional economy at entry (context only),Course was a lower choice: check course fit,Heavy semester 1 course load: check study plan
+678,S4042,Low,0.11,Regional economy at entry (context only),Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+679,S3374,Low,0.11,Admission route linked with higher risk: offer a welcome check-in,Regional economy at entry (context only),Few semester 1 exams taken: check engagement
+680,S3575,Low,0.108,Course with higher dropout: offer programme mentoring,Housing situation linked with higher risk: check living arrangements,Few semester 1 exams taken: check engagement
+681,S4094,Low,0.108,Course with higher dropout: offer programme mentoring,Regional economy at entry (context only),Few semester 1 exams taken: check engagement
+682,S1836,Low,0.107,Outstanding payments: offer a financial support check-in,Few semester 1 exams taken: check engagement,Regional economy at entry (context only)
+683,S0409,Low,0.107,Regional economy at entry (context only),Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+684,S4397,Low,0.107,Course with higher dropout: offer programme mentoring,Housing situation linked with higher risk: check living arrangements,Few semester 1 exams taken: check engagement
+685,S3099,Low,0.107,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements,Regional economy at entry (context only)
+686,S0761,Low,0.107,Credit transfer pattern: check study plan,Heavy semester 1 course load: check study plan,Regional economy at entry (context only)
+687,S4234,Low,0.106,Heavy semester 1 course load: check study plan,Course was a lower choice: check course fit,No scholarship: check eligibility for financial aid
+688,S4097,Low,0.104,Mature student: may need flexible study support,Admission route linked with higher risk: offer a welcome check-in,Previous qualification route: offer study skills support
+689,S3299,Low,0.104,Regional economy at entry (context only),Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+690,S2135,Low,0.104,Heavy semester 1 course load: check study plan,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+691,S2513,Low,0.103,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+692,S2055,Low,0.103,Course with higher dropout: offer programme mentoring,Regional economy at entry (context only),Heavy semester 1 course load: check study plan
+693,S2272,Low,0.102,Admission route linked with higher risk: offer a welcome check-in,Housing situation linked with higher risk: check living arrangements,Course with higher dropout: offer programme mentoring
+694,S2346,Low,0.102,Credit transfer pattern: check study plan,Heavy semester 1 course load: check study plan,Housing situation linked with higher risk: check living arrangements
+695,S0619,Low,0.102,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in,Housing situation linked with higher risk: check living arrangements
+696,S1352,Low,0.102,Heavy semester 1 course load: check study plan,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+697,S3135,Low,0.101,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in,Regional economy at entry (context only)
+698,S3988,Low,0.101,Heavy semester 1 course load: check study plan,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+699,S2543,Low,0.101,Course with higher dropout: offer programme mentoring,Regional economy at entry (context only),Heavy semester 1 course load: check study plan
+700,S1013,Low,0.101,Admission route linked with higher risk: offer a welcome check-in,Few semester 1 exams taken: check engagement,Regional economy at entry (context only)
+701,S0023,Low,0.1,Heavy semester 1 course load: check study plan,No scholarship: check eligibility for financial aid,Course was a lower choice: check course fit
+702,S1696,Low,0.1,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in,Housing situation linked with higher risk: check living arrangements
+703,S1649,Low,0.1,Regional economy at entry (context only),Heavy semester 1 course load: check study plan,Course was a lower choice: check course fit
+704,S3431,Low,0.099,Admission route linked with higher risk: offer a welcome check-in,Course with higher dropout: offer programme mentoring,Few semester 1 exams taken: check engagement
+705,S3631,Low,0.098,Heavy semester 1 course load: check study plan,Regional economy at entry (context only),Housing situation linked with higher risk: check living arrangements
+706,S2153,Low,0.098,Regional economy at entry (context only),Heavy semester 1 course load: check study plan,No scholarship: check eligibility for financial aid
+707,S0795,Low,0.098,Course with higher dropout: offer programme mentoring,Course was a lower choice: check course fit,Few semester 1 exams taken: check engagement
+708,S4055,Low,0.098,Course with higher dropout: offer programme mentoring,Housing situation linked with higher risk: check living arrangements,Few semester 1 exams taken: check engagement
+709,S4318,Low,0.098,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in,Regional economy at entry (context only)
+710,S1880,Low,0.097,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+711,S0252,Low,0.097,Course with higher dropout: offer programme mentoring,Housing situation linked with higher risk: check living arrangements,Course was a lower choice: check course fit
+712,S4370,Low,0.097,Heavy semester 1 course load: check study plan,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+713,S2803,Low,0.096,Course with higher dropout: offer programme mentoring,Regional economy at entry (context only),Few semester 1 exams taken: check engagement
+714,S0542,Low,0.096,No scholarship: check eligibility for financial aid,Low semester 1 grades: offer tutoring,Few semester 1 exams taken: check engagement
+715,S1416,Low,0.096,No scholarship: check eligibility for financial aid,Few semester 1 exams taken: check engagement,Course was a lower choice: check course fit
+716,S3022,Low,0.095,Heavy semester 1 course load: check study plan,No scholarship: check eligibility for financial aid,Few semester 1 exams taken: check engagement
+717,S3016,Low,0.095,Regional economy at entry (context only),Heavy semester 1 course load: check study plan,No scholarship: check eligibility for financial aid
+718,S3351,Low,0.094,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements,Mature student: may need flexible study support
+719,S3868,Low,0.094,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+720,S1422,Low,0.094,Housing situation linked with higher risk: check living arrangements,Few semester 1 exams taken: check engagement,Course was a lower choice: check course fit
+721,S1907,Low,0.093,Course was a lower choice: check course fit,Heavy semester 1 course load: check study plan,No scholarship: check eligibility for financial aid
+722,S1485,Low,0.092,Admission route linked with higher risk: offer a welcome check-in,Heavy semester 1 course load: check study plan,Previous qualification route: offer study skills support
+723,S0285,Low,0.091,No scholarship: check eligibility for financial aid,Few semester 1 exams taken: check engagement,Regional economy at entry (context only)
+724,S1652,Low,0.091,Heavy semester 1 course load: check study plan,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+725,S1949,Low,0.091,Course with higher dropout: offer programme mentoring,Housing situation linked with higher risk: check living arrangements,Few semester 1 exams taken: check engagement
+726,S1219,Low,0.091,Heavy semester 1 course load: check study plan,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+727,S3789,Low,0.09,No scholarship: check eligibility for financial aid,Regional economy at entry (context only),Few semester 1 exams taken: check engagement
+728,S1160,Low,0.09,Housing situation linked with higher risk: check living arrangements,Few semester 1 exams taken: check engagement,Regional economy at entry (context only)
+729,S4164,Low,0.089,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+730,S2752,Low,0.089,Regional economy at entry (context only),Admission route linked with higher risk: offer a welcome check-in,Course with higher dropout: offer programme mentoring
+731,S2572,Low,0.089,Mature student: may need flexible study support,Heavy semester 1 course load: check study plan,No scholarship: check eligibility for financial aid
+732,S1847,Low,0.089,Admission route linked with higher risk: offer a welcome check-in,Regional economy at entry (context only),No scholarship: check eligibility for financial aid
+733,S3262,Low,0.088,Housing situation linked with higher risk: check living arrangements,Few semester 1 exams taken: check engagement,Course was a lower choice: check course fit
+734,S0549,Low,0.088,Heavy semester 1 course load: check study plan,No scholarship: check eligibility for financial aid,Regional economy at entry (context only)
+735,S3363,Low,0.087,Course was a lower choice: check course fit,Housing situation linked with higher risk: check living arrangements,Few semester 1 exams taken: check engagement
+736,S0111,Low,0.087,Regional economy at entry (context only),No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+737,S0453,Low,0.087,Regional economy at entry (context only),Heavy semester 1 course load: check study plan,No scholarship: check eligibility for financial aid
+738,S3974,Low,0.087,Outstanding payments: offer a financial support check-in,Regional economy at entry (context only),Heavy semester 1 course load: check study plan
+739,S3278,Low,0.086,Housing situation linked with higher risk: check living arrangements,Regional economy at entry (context only),
+740,S3386,Low,0.086,Regional economy at entry (context only),,
+741,S3236,Low,0.085,Regional economy at entry (context only),Heavy semester 1 course load: check study plan,No scholarship: check eligibility for financial aid
+742,S2419,Low,0.085,Fees not up to date: offer a financial support check-in,Heavy semester 1 course load: check study plan,Credit transfer pattern: check study plan
+743,S0052,Low,0.084,Heavy semester 1 course load: check study plan,Housing situation linked with higher risk: check living arrangements,Regional economy at entry (context only)
+744,S1672,Low,0.084,Regional economy at entry (context only),No scholarship: check eligibility for financial aid,
+745,S0188,Low,0.084,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in,Housing situation linked with higher risk: check living arrangements
+746,S3546,Low,0.084,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in,Housing situation linked with higher risk: check living arrangements
+747,S1331,Low,0.083,Course with higher dropout: offer programme mentoring,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in
+748,S2006,Low,0.083,No scholarship: check eligibility for financial aid,Few semester 1 exams taken: check engagement,Regional economy at entry (context only)
+749,S0903,Low,0.083,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+750,S3734,Low,0.082,Mature student: may need flexible study support,Admission route linked with higher risk: offer a welcome check-in,Few semester 1 exams taken: check engagement
+751,S2222,Low,0.082,Heavy semester 1 course load: check study plan,Regional economy at entry (context only),No scholarship: check eligibility for financial aid
+752,S2016,Low,0.082,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements,Few semester 1 exams taken: check engagement
+753,S2962,Low,0.082,Heavy semester 1 course load: check study plan,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+754,S2732,Low,0.081,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements,Few semester 1 exams taken: check engagement
+755,S4160,Low,0.081,Course with higher dropout: offer programme mentoring,Housing situation linked with higher risk: check living arrangements,Few semester 1 exams taken: check engagement
+756,S0028,Low,0.079,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements,Regional economy at entry (context only)
+757,S0922,Low,0.077,Mature student: may need flexible study support,Admission route linked with higher risk: offer a welcome check-in,Few semester 1 exams taken: check engagement
+758,S3950,Low,0.077,Regional economy at entry (context only),,
+759,S1365,Low,0.077,Heavy semester 1 course load: check study plan,No scholarship: check eligibility for financial aid,Few semester 1 exams taken: check engagement
+760,S1060,Low,0.077,Heavy semester 1 course load: check study plan,No scholarship: check eligibility for financial aid,Regional economy at entry (context only)
+761,S1087,Low,0.076,Course with higher dropout: offer programme mentoring,Admission route linked with higher risk: offer a welcome check-in,Few semester 1 exams taken: check engagement
+762,S4223,Low,0.076,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements,Few semester 1 exams taken: check engagement
+763,S4176,Low,0.076,Heavy semester 1 course load: check study plan,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+764,S1340,Low,0.075,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in,Housing situation linked with higher risk: check living arrangements
+765,S2893,Low,0.075,Course with higher dropout: offer programme mentoring,Housing situation linked with higher risk: check living arrangements,Few semester 1 exams taken: check engagement
+766,S2992,Low,0.075,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in,Housing situation linked with higher risk: check living arrangements
+767,S3782,Low,0.074,Housing situation linked with higher risk: check living arrangements,Course was a lower choice: check course fit,Course with higher dropout: offer programme mentoring
+768,S4180,Low,0.074,Regional economy at entry (context only),Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in
+769,S2996,Low,0.074,Heavy semester 1 course load: check study plan,Course was a lower choice: check course fit,Admission route linked with higher risk: offer a welcome check-in
+770,S2345,Low,0.074,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+771,S2792,Low,0.074,No scholarship: check eligibility for financial aid,Few semester 1 exams taken: check engagement,Regional economy at entry (context only)
+772,S0986,Low,0.073,Heavy semester 1 course load: check study plan,No scholarship: check eligibility for financial aid,Regional economy at entry (context only)
+773,S3804,Low,0.073,Heavy semester 1 course load: check study plan,Credit transfer pattern: check study plan,Previous qualification route: offer study skills support
+774,S0247,Low,0.073,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in,Housing situation linked with higher risk: check living arrangements
+775,S0050,Low,0.072,Regional economy at entry (context only),Few semester 1 exams taken: check engagement,
+776,S2432,Low,0.072,Course with higher dropout: offer programme mentoring,Few semester 1 exams taken: check engagement,Mature student: may need flexible study support
+777,S1715,Low,0.071,Admission route linked with higher risk: offer a welcome check-in,Course was a lower choice: check course fit,Housing situation linked with higher risk: check living arrangements
+778,S1335,Low,0.07,Regional economy at entry (context only),Heavy semester 1 course load: check study plan,No scholarship: check eligibility for financial aid
+779,S2742,Low,0.07,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid,Few semester 1 exams taken: check engagement
+780,S0290,Low,0.067,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in,No scholarship: check eligibility for financial aid
+781,S1723,Low,0.066,Heavy semester 1 course load: check study plan,Credit transfer pattern: check study plan,Admission route linked with higher risk: offer a welcome check-in
+782,S0049,Low,0.066,Credit transfer pattern: check study plan,Few semester 1 exams taken: check engagement,Regional economy at entry (context only)
+783,S2983,Low,0.066,Course was a lower choice: check course fit,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in
+784,S1972,Low,0.066,Admission route linked with higher risk: offer a welcome check-in,Housing situation linked with higher risk: check living arrangements,Few semester 1 exams taken: check engagement
+785,S3927,Low,0.065,Heavy semester 1 course load: check study plan,Course was a lower choice: check course fit,Admission route linked with higher risk: offer a welcome check-in
+786,S3108,Low,0.065,Heavy semester 1 course load: check study plan,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+787,S3511,Low,0.065,Course was a lower choice: check course fit,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in
+788,S1042,Low,0.064,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in,Course was a lower choice: check course fit
+789,S0334,Low,0.064,No scholarship: check eligibility for financial aid,Regional economy at entry (context only),Few semester 1 exams taken: check engagement
+790,S3758,Low,0.063,Regional economy at entry (context only),Heavy semester 1 course load: check study plan,No scholarship: check eligibility for financial aid
+791,S3828,Low,0.063,Housing situation linked with higher risk: check living arrangements,Regional economy at entry (context only),
+792,S2131,Low,0.063,No scholarship: check eligibility for financial aid,Regional economy at entry (context only),
+793,S1638,Low,0.063,Heavy semester 1 course load: check study plan,Regional economy at entry (context only),
+794,S0788,Low,0.062,Heavy semester 1 course load: check study plan,No scholarship: check eligibility for financial aid,Few semester 1 exams taken: check engagement
+795,S2103,Low,0.062,Regional economy at entry (context only),Course was a lower choice: check course fit,Heavy semester 1 course load: check study plan
+796,S2167,Low,0.061,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in,Housing situation linked with higher risk: check living arrangements
+797,S1095,Low,0.061,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in,Housing situation linked with higher risk: check living arrangements
+798,S1190,Low,0.06,Course with higher dropout: offer programme mentoring,Few semester 1 exams taken: check engagement,Regional economy at entry (context only)
+799,S1226,Low,0.059,Admission route linked with higher risk: offer a welcome check-in,Housing situation linked with higher risk: check living arrangements,Regional economy at entry (context only)
+800,S3645,Low,0.059,Regional economy at entry (context only),Housing situation linked with higher risk: check living arrangements,Course was a lower choice: check course fit
+801,S1287,Low,0.059,Housing situation linked with higher risk: check living arrangements,Course with higher dropout: offer programme mentoring,Course was a lower choice: check course fit
+802,S2420,Low,0.058,Admission route linked with higher risk: offer a welcome check-in,Heavy semester 1 course load: check study plan,No scholarship: check eligibility for financial aid
+803,S4228,Low,0.057,Course was a lower choice: check course fit,Housing situation linked with higher risk: check living arrangements,Few semester 1 exams taken: check engagement
+804,S1604,Low,0.057,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements,Regional economy at entry (context only)
+805,S2468,Low,0.057,Regional economy at entry (context only),,
+806,S2244,Low,0.057,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in,Course was a lower choice: check course fit
+807,S4131,Low,0.056,Regional economy at entry (context only),Heavy semester 1 course load: check study plan,Course was a lower choice: check course fit
+808,S3869,Low,0.056,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements,Regional economy at entry (context only)
+809,S3383,Low,0.056,Admission route linked with higher risk: offer a welcome check-in,Housing situation linked with higher risk: check living arrangements,Few semester 1 exams taken: check engagement
+810,S4126,Low,0.055,Heavy semester 1 course load: check study plan,Housing situation linked with higher risk: check living arrangements,Regional economy at entry (context only)
+811,S1362,Low,0.054,Heavy semester 1 course load: check study plan,Course was a lower choice: check course fit,Housing situation linked with higher risk: check living arrangements
+812,S1423,Low,0.054,Admission route linked with higher risk: offer a welcome check-in,Housing situation linked with higher risk: check living arrangements,Course was a lower choice: check course fit
+813,S4222,Low,0.054,No scholarship: check eligibility for financial aid,Regional economy at entry (context only),
+814,S4004,Low,0.054,Heavy semester 1 course load: check study plan,Housing situation linked with higher risk: check living arrangements,Few semester 1 exams taken: check engagement
+815,S1930,Low,0.053,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in,Housing situation linked with higher risk: check living arrangements
+816,S3122,Low,0.052,Course with higher dropout: offer programme mentoring,Heavy semester 1 course load: check study plan,Regional economy at entry (context only)
+817,S0668,Low,0.051,Credit transfer pattern: check study plan,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in
+818,S3773,Low,0.051,Course was a lower choice: check course fit,Housing situation linked with higher risk: check living arrangements,Few semester 1 exams taken: check engagement
+819,S0824,Low,0.051,Housing situation linked with higher risk: check living arrangements,Regional economy at entry (context only),Few semester 1 exams taken: check engagement
+820,S3387,Low,0.05,Heavy semester 1 course load: check study plan,No scholarship: check eligibility for financial aid,Few semester 1 exams taken: check engagement
+821,S0068,Low,0.05,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements,Regional economy at entry (context only)
+822,S0270,Low,0.049,Heavy semester 1 course load: check study plan,Course was a lower choice: check course fit,Regional economy at entry (context only)
+823,S4200,Low,0.049,Heavy semester 1 course load: check study plan,Housing situation linked with higher risk: check living arrangements,Few semester 1 exams taken: check engagement
+824,S3302,Low,0.049,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in,Housing situation linked with higher risk: check living arrangements
+825,S4033,Low,0.049,Heavy semester 1 course load: check study plan,Course was a lower choice: check course fit,No scholarship: check eligibility for financial aid
+826,S4039,Low,0.049,Housing situation linked with higher risk: check living arrangements,Course was a lower choice: check course fit,Few semester 1 exams taken: check engagement
+827,S0893,Low,0.048,Heavy semester 1 course load: check study plan,Housing situation linked with higher risk: check living arrangements,Regional economy at entry (context only)
+828,S2571,Low,0.048,Heavy semester 1 course load: check study plan,Outstanding payments: offer a financial support check-in,No scholarship: check eligibility for financial aid
+829,S1332,Low,0.048,Heavy semester 1 course load: check study plan,No scholarship: check eligibility for financial aid,Few semester 1 exams taken: check engagement
+830,S3643,Low,0.047,Admission route linked with higher risk: offer a welcome check-in,Few semester 1 exams taken: check engagement,Course was a lower choice: check course fit
+831,S1151,Low,0.047,Course with higher dropout: offer programme mentoring,Few semester 1 exams taken: check engagement,Regional economy at entry (context only)
+832,S4111,Low,0.047,Heavy semester 1 course load: check study plan,Housing situation linked with higher risk: check living arrangements,Few semester 1 exams taken: check engagement
+833,S3170,Low,0.047,Regional economy at entry (context only),Heavy semester 1 course load: check study plan,Housing situation linked with higher risk: check living arrangements
+834,S3019,Low,0.047,Housing situation linked with higher risk: check living arrangements,Course was a lower choice: check course fit,Regional economy at entry (context only)
+835,S4291,Low,0.046,Heavy semester 1 course load: check study plan,Credit transfer pattern: check study plan,Housing situation linked with higher risk: check living arrangements
+836,S1229,Low,0.046,Heavy semester 1 course load: check study plan,Course was a lower choice: check course fit,No scholarship: check eligibility for financial aid
+837,S1641,Low,0.045,Heavy semester 1 course load: check study plan,Course was a lower choice: check course fit,Housing situation linked with higher risk: check living arrangements
+838,S0637,Low,0.045,Heavy semester 1 course load: check study plan,Course was a lower choice: check course fit,Regional economy at entry (context only)
+839,S1055,Low,0.045,Heavy semester 1 course load: check study plan,Regional economy at entry (context only),Housing situation linked with higher risk: check living arrangements
+840,S0162,Low,0.044,Regional economy at entry (context only),Heavy semester 1 course load: check study plan,Housing situation linked with higher risk: check living arrangements
+841,S0906,Low,0.044,Heavy semester 1 course load: check study plan,Housing situation linked with higher risk: check living arrangements,Course was a lower choice: check course fit
+842,S0007,Low,0.044,Regional economy at entry (context only),Heavy semester 1 course load: check study plan,Housing situation linked with higher risk: check living arrangements
+843,S3470,Low,0.044,Heavy semester 1 course load: check study plan,Course was a lower choice: check course fit,Housing situation linked with higher risk: check living arrangements
+844,S2161,Low,0.043,Heavy semester 1 course load: check study plan,Course was a lower choice: check course fit,Few semester 1 exams taken: check engagement
+845,S3396,Low,0.043,Credit transfer pattern: check study plan,Heavy semester 1 course load: check study plan,No scholarship: check eligibility for financial aid
+846,S2744,Low,0.043,Housing situation linked with higher risk: check living arrangements,Few semester 1 exams taken: check engagement,Regional economy at entry (context only)
+847,S1667,Low,0.042,Admission route linked with higher risk: offer a welcome check-in,Regional economy at entry (context only),
+848,S2002,Low,0.042,Regional economy at entry (context only),Few semester 1 exams taken: check engagement,
+849,S0765,Low,0.042,Credit transfer pattern: check study plan,Heavy semester 1 course load: check study plan,Mature student: may need flexible study support
+850,S4390,Low,0.042,Regional economy at entry (context only),Few semester 1 exams taken: check engagement,
+851,S2477,Low,0.041,Heavy semester 1 course load: check study plan,Credit transfer pattern: check study plan,Mature student: may need flexible study support
+852,S2562,Low,0.041,Heavy semester 1 course load: check study plan,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+853,S3096,Low,0.041,Course was a lower choice: check course fit,Regional economy at entry (context only),Few semester 1 exams taken: check engagement
+854,S3166,Low,0.04,Housing situation linked with higher risk: check living arrangements,Regional economy at entry (context only),
+855,S4325,Low,0.04,Heavy semester 1 course load: check study plan,Regional economy at entry (context only),Few semester 1 exams taken: check engagement
+856,S3960,Low,0.039,Few semester 1 exams taken: check engagement,Regional economy at entry (context only),
+857,S1608,Low,0.039,Heavy semester 1 course load: check study plan,Course was a lower choice: check course fit,No scholarship: check eligibility for financial aid
+858,S0230,Low,0.038,Heavy semester 1 course load: check study plan,Housing situation linked with higher risk: check living arrangements,Regional economy at entry (context only)
+859,S1009,Low,0.038,Heavy semester 1 course load: check study plan,Regional economy at entry (context only),Few semester 1 exams taken: check engagement
+860,S1057,Low,0.038,Heavy semester 1 course load: check study plan,Housing situation linked with higher risk: check living arrangements,Few semester 1 exams taken: check engagement
+861,S4295,Low,0.035,Heavy semester 1 course load: check study plan,Credit transfer pattern: check study plan,Regional economy at entry (context only)
+862,S3240,Low,0.033,Regional economy at entry (context only),Few semester 1 exams taken: check engagement,
+863,S3477,Low,0.031,Heavy semester 1 course load: check study plan,Credit transfer pattern: check study plan,Outstanding payments: offer a financial support check-in
+864,S0543,Low,0.031,Regional economy at entry (context only),Few semester 1 exams taken: check engagement,
+865,S2633,Low,0.028,Heavy semester 1 course load: check study plan,No scholarship: check eligibility for financial aid,Housing situation linked with higher risk: check living arrangements
+866,S0271,Low,0.027,Regional economy at entry (context only),,
+867,S1947,Low,0.027,Heavy semester 1 course load: check study plan,No scholarship: check eligibility for financial aid,Regional economy at entry (context only)
+868,S0624,Low,0.027,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in,Housing situation linked with higher risk: check living arrangements
+869,S3126,Low,0.027,Heavy semester 1 course load: check study plan,Credit transfer pattern: check study plan,Mature student: may need flexible study support
+870,S2188,Low,0.026,Heavy semester 1 course load: check study plan,Course was a lower choice: check course fit,Housing situation linked with higher risk: check living arrangements
+871,S1516,Low,0.025,Credit transfer pattern: check study plan,Heavy semester 1 course load: check study plan,Housing situation linked with higher risk: check living arrangements
+872,S1647,Low,0.024,Heavy semester 1 course load: check study plan,Credit transfer pattern: check study plan,No scholarship: check eligibility for financial aid
+873,S1725,Low,0.024,Credit transfer pattern: check study plan,Heavy semester 1 course load: check study plan,No scholarship: check eligibility for financial aid
+874,S0338,Low,0.023,Heavy semester 1 course load: check study plan,Course was a lower choice: check course fit,Housing situation linked with higher risk: check living arrangements
+875,S1225,Low,0.023,Heavy semester 1 course load: check study plan,Housing situation linked with higher risk: check living arrangements,Course was a lower choice: check course fit
+876,S1391,Low,0.02,Heavy semester 1 course load: check study plan,Housing situation linked with higher risk: check living arrangements,Course was a lower choice: check course fit
+877,S2057,Low,0.02,Heavy semester 1 course load: check study plan,Credit transfer pattern: check study plan,Outstanding payments: offer a financial support check-in
+878,S4245,Low,0.02,Heavy semester 1 course load: check study plan,Credit transfer pattern: check study plan,No scholarship: check eligibility for financial aid
+879,S2099,Low,0.019,Heavy semester 1 course load: check study plan,Admission route linked with higher risk: offer a welcome check-in,Regional economy at entry (context only)
+880,S3995,Low,0.018,Heavy semester 1 course load: check study plan,Credit transfer pattern: check study plan,No scholarship: check eligibility for financial aid
+881,S3671,Low,0.011,Heavy semester 1 course load: check study plan,Credit transfer pattern: check study plan,Housing situation linked with higher risk: check living arrangements
+882,S1307,Low,0.01,Heavy semester 1 course load: check study plan,Credit transfer pattern: check study plan,Regional economy at entry (context only)
+883,S1727,Low,0.007,Heavy semester 1 course load: check study plan,Credit transfer pattern: check study plan,Mature student: may need flexible study support
+884,S2454,Low,0.006,Heavy semester 1 course load: check study plan,Credit transfer pattern: check study plan,No scholarship: check eligibility for financial aid
+885,S0895,Low,0.002,Heavy semester 1 course load: check study plan,Credit transfer pattern: check study plan,Regional economy at entry (context only)

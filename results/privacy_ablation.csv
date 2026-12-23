@@ -1,0 +1,7 @@
+Stage,Feature set,Precision@50,Precision@150,PR-AUC
+Week 20,Chosen model,0.98,0.9333333333333333,0.8695216695137135
+Week 20,"Add gender, nationality, marital status, special needs",0.98,0.94,0.8708635925348371
+Week 20,Add parents' education and occupation,0.98,0.94,0.8699741860028531
+Week 20,"Remove financial data (fees, debtor, scholarship)",0.98,0.92,0.8220960269284305
+Week 0,Chosen model,0.78,0.6666666666666666,0.5906252764304438
+Week 0,Add parents' education and occupation,0.8,0.7,0.6292535838983287

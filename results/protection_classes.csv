@@ -1,0 +1,35 @@
+Feature,Protection class,Used by the model
+Unemployment rate,Public (regional statistics),Yes
+Inflation rate,Public (regional statistics),Yes
+GDP,Public (regional statistics),Yes
+Application mode,Internal (academic record),Yes
+Application order,Internal (academic record),Yes
+Course,Internal (academic record),Yes
+Daytime/evening attendance,Internal (academic record),Yes
+Previous qualification,Internal (academic record),Yes
+Curricular units 1st sem (credited),Internal (academic record),Yes
+Curricular units 1st sem (enrolled),Internal (academic record),Yes
+Curricular units 1st sem (evaluations),Internal (academic record),Yes
+Curricular units 1st sem (approved),Internal (academic record),Yes
+Curricular units 1st sem (grade),Internal (academic record),Yes
+Curricular units 1st sem (without evaluations),Internal (academic record),Yes
+Curricular units 2nd sem (credited),Internal (academic record),Yes
+Curricular units 2nd sem (enrolled),Internal (academic record),Yes
+Curricular units 2nd sem (evaluations),Internal (academic record),Yes
+Curricular units 2nd sem (approved),Internal (academic record),Yes
+Curricular units 2nd sem (grade),Internal (academic record),Yes
+Curricular units 2nd sem (without evaluations),Internal (academic record),Yes
+Age at enrollment,Confidential (personal and family),Yes
+Displaced,Confidential (personal and family),Yes
+Mother's qualification,Confidential (personal and family),No (fairness check only)
+Father's qualification,Confidential (personal and family),No (fairness check only)
+Mother's occupation,Confidential (personal and family),No (fairness check only)
+Father's occupation,Confidential (personal and family),No (fairness check only)
+Gender,Confidential (personal and family),No (fairness check only)
+Marital status,Confidential (personal and family),No (fairness check only)
+Nacionality,Confidential (personal and family),No (fairness check only)
+International,Confidential (personal and family),No (fairness check only)
+Debtor,Restricted (financial and health),Yes
+Tuition fees up to date,Restricted (financial and health),Yes
+Scholarship holder,Restricted (financial and health),Yes
+Educational special needs,Restricted (financial and health),No (fairness check only)
